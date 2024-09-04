@@ -1,0 +1,1 @@
+Nous tenons à remercier Jean Michel Bruel et Fabrice Pelleau pour leur encadrement, leurs conseils et leur disponibilité pour le projet. Et nous tenons aussi à remercier l'IUT de Blagnac pour la confiance accordé pour ce projet. 
