@@ -5,6 +5,6 @@
 
 - Les objectifs du projet, incluent la mise à disposition d’un outil permettant aux enseignants de saisir ou d'envoyer des questions facilement, de regrouper les questions de la semaine et de générer un PDF (pour un contrôle), et de conserver les questions dans une base pour pouvoir les reposer. Aussi permettre à l’enseignant d’utiliser un LLM (comme GPT, Claude, etc...) à partir d’un texte ou d’un PDF. Enfin, le projet comprend la création d’un tableau de bord pour les enseignants afin de suivre la progression des étudiants, et un autre pour les étudiants où ils pourront consulter leurs réponses. Et si possible d’intégrer les QCM avec une version Moodle.
 
-- À l'avenir, les QCM hebdomadaires pourront être réintégrés au sein de l’IUT de Blagnac, et il est possible que d'autres IUT ou même établissement bénéficient de ce système.
+- À l'avenir, les QCM hebdomadaires pourront être réintégrés au sein de l’IUT de Blagnac, et il est possible que d'autres IUT ou même d'autres établissements bénéficient de ce système.
 
 
