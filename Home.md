@@ -1,11 +1,9 @@
+Bienvenue sur la page Wiki du projet AUTO-QCM !
 
-- À l’IUT de Blagnac, les enseignants avaient la possibilité de proposer des QCM hebdomadaires aux étudiants via une plateforme dédiée. L'objectif de ces QCM est de réviser les cours des semaines précédentes et de voir la progression des étudiants. Malheureusement par faute de moyen et de support d’activité, cette activité est stoppée à la rentrée 2024.
+<img src="[URL_de_l_image](https://github.com/user-attachments/assets/fc24e3e4-270e-4965-ab07-447b20733fd3)" alt="LOGO" width="100" height="100">
 
-- Ce projet vise à reprendre ce système, tout en automatisant le processus grâce à l'intégration de l’intelligence artificielle. Ce projet est fait en interne au sein du département d’informatique de l’IUT de Blagnac.
+Vous trouverez ici toute la documentation du projet.
 
-- Les objectifs du projet, incluent la mise à disposition d’un outil permettant aux enseignants de saisir ou d'envoyer des questions facilement, de regrouper les questions de la semaine et de générer un PDF (pour un contrôle), et de conserver les questions dans une base pour pouvoir les reposer. Aussi permettre à l’enseignant d’utiliser un LLM (comme GPT, Claude, etc...) à partir d’un texte ou d’un PDF. Enfin, le projet comprend la création d’un tableau de bord pour les enseignants afin de suivre la progression des étudiants, et un autre pour les étudiants où ils pourront consulter leurs réponses. Et si possible d’intégrer les QCM avec une version Moodle.
-
-- À l'avenir, les QCM hebdomadaires pourront être réintégrés au sein de l’IUT de Blagnac, et il est possible que d'autres IUT ou même d'autres établissements bénéficient de ce système.
-
-
-
+* https://github.com/Tructruc/SAE-ALT-S3-Dev-23-24-Occupation-salles-3A-Groupe-2/wiki/Documentation-Technique-%E2%80%90-SAE%E2%80%90ALT%E2%80%90S3%E2%80%90Dev%E2%80%9023%E2%80%9024%E2%80%90Occupation%E2%80%90salles[Documentation Technique]
+* https://github.com/Tructruc/SAE-ALT-S3-Dev-23-24-Occupation-salles-3A-Groupe-2/wiki/Documentation-Utilisateur-%E2%80%90-SAE%E2%80%90ALT%E2%80%90S3%E2%80%90Dev%E2%80%9023%E2%80%9024%E2%80%90Occupation%E2%80%90salles[Documentation Utilisateur]
+* https://github.com/Tructruc/SAE-ALT-S3-Dev-23-24-Occupation-salles-3A-Groupe-2/wiki/Cahier-de-Test-%E2%80%90-SAE%E2%80%90ALT%E2%80%90S3%E2%80%90Dev%E2%80%9023%E2%80%9024%E2%80%90Occupation%E2%80%90salles[Cahier de Test]
