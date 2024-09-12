@@ -7,5 +7,5 @@ Vous trouverez ici toute la documentation du projet.
 
 * https://github.com/enzofrnt/AUTO-QCM/wiki/Documentation-technique[Documentation Technique]
 * https://github.com/enzofrnt/AUTO-QCM/wiki/Documentation-utilisateur[Documentation Utilisateur]
-* https://github.com/enzofrnt/AUTO-QCM/wiki/Cahier de Test[Cahier de Test]
+* https://github.com/enzofrnt/AUTO-QCM/wiki/Cahier-de-Test[Cahier de Test]
 * https://github.com/enzofrnt/AUTO-QCM/wiki/Remerciement[Remerciement]
