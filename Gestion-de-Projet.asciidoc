@@ -3,7 +3,7 @@
 
 Date: 28-01-2024
 
-Sur cette page vous retrouverez toute la gestion de projet de notre projet de SAE.
+Sur cette page, vous retrouverez toute la gestion de projet de notre projet de SAE.
 
 ---
 
@@ -15,4 +15,8 @@ Sur cette page vous retrouverez toute la gestion de projet de notre projet de SA
 
 == Retour d’expérience du Sprint 1
 
-A REMPLIR
+À REMPLIR
+
+== Retour d’expérience du Projet
+
+__Sera remplir à la fin du projet.__
