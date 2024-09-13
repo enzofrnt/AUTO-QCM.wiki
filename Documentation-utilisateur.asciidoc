@@ -1,0 +1,97 @@
+= Documentation Utilisateur - AUTO-QCM
+
+== Introduction
+
+AUTO-QCM est un outil automatisé pour la création, gestion et évaluation de QCM (Questions à Choix Multiples). Ce projet est conçu pour simplifier la génération et l'évaluation des questionnaires, en offrant une interface conviviale et des fonctionnalités puissantes.
+
+== Prérequis
+
+Avant de commencer, assurez-vous que vous disposez des éléments suivants :
+
+* Python 3.7 ou supérieur
+* Docker (pour créer, déployer et exécuter des applications dans des conteneurs isolés et portables)
+* Git (pour cloner le dépôt)
+
+== Installation
+
+
+Ouvrez votre terminal et exécutez la commande suivante pour cloner le dépôt :
+[source,bash]
+----
+git clone https://github.com/enzofrnt/AUTO-QCM.git
+----
+
+
+Accédez au répertoire cloné :
+[source,bash]
+----
+cd AUTO-QCM
+cd deploiement-dev
+----
+
+
+Utilisez docker pour installer les dépendances requises :
+[source,bash]
+----
+docker compose up -d --build
+----
+
+== Utilisation
+
+=== Lancer l'application
+
+Pour debug l'application, rendez vous sur la page suivante :
+[source,]
+----
+localhost:8000
+----
+
+=== Fonctionnalités Principales
+
+* **Connexion** : Connectez vous avec vos identifiants, en fonction de votre statut (étudiant ou enseignants), vous aurez accès à différentes pages
+* **Créer une question** (uniquement enseignants) : Créez des questions, précisez les réponses et donnez les coefficients. Vous pouvez aussi ajouter des tags pour catégoriser.
+* **Création de QCM** (uniquement enseignants) : Créez des questionnaires en ajoutant des questions déjà créées.
+* **Consulter la liste de question** (uniquement enseignants) : Consultez toutesles questions créées par les enseignants.
+* **Exporter un QCM** (uniquement enseignants) : Vous pouvez exporter le QCM sous la forme d'un QCM importable dans Moodle.
+* **Consulter le tableau de bord (version enseignant)** : Vous pouvez accéder aux QCM que vous avez créés, à vos questions, un calendrier pour voir vos QCM.
+* **Consulter le tableau de bord (version étudiant)** : Vous pouvez accéder à vos notes, vos QCM effectués et à diverses statistiques.
+* **Consulter le tableau de bord d'un étudiant** (uniquement enseignants) : A l'aide d'une fonction de recherche, vous pouvez consulter le tableau de bord d'un étudiant.
+
+=== Interface Utilisateur
+
+L'application dispose d'une interface graphique simple. Voici les principales sections :
+
+* **Écran d'accueil** : Accédez aux fonctionnalités principales et naviguez dans l'application.
+* **Création de Questionnaire** : Entrez les détails du questionnaire, ajoutez des questions, et définissez les options de réponse.
+* **Évaluation** : Importez les réponses des utilisateurs, et générez des rapports détaillés.
+* **Paramètres** : Configurez les paramètres de l'application selon vos besoins.
+
+== Commandes et Options
+
+Vous pouvez également utiliser des commandes spécifiques pour des fonctionnalités avancées.
+
+* **Créer un nouveau QCM** :
+[source,bash]
+----
+python main.py create --title "Titre du QCM"
+----
+
+* **Évaluer un QCM** :
+[source,bash]
+----
+python main.py evaluate --file "chemin/vers/fichier.xlsx"
+----
+
+* **Exporter un QCM** :
+[source,bash]
+----
+python main.py export --format pdf --file "chemin/vers/fichier.qcm"
+----
+
+== Support et Contribuer
+
+Si vous rencontrez des problèmes ou si vous souhaitez contribuer au projet, n'hésitez pas à ouvrir une issue ou à soumettre une pull request sur https://github.com/enzofrnt/AUTO-QCM.
+
+== Licence
+
+Ce projet est sous la licence MIT. Veuillez consulter le fichier LICENSE pour plus de détails.
