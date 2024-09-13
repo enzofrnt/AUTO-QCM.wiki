@@ -36,7 +36,7 @@ Utilisez docker pour installer les dépendances requises :
 docker compose up -d --build
 ----
 
-Ensuite sur le logiciel Docker Desktop, il faut utiliser la commande suivante pour remplir la base de données avec des données factice : 
+Ensuite, sur le logiciel Docker Desktop, il faut utiliser la commande suivante pour remplir la base de données avec des données factice : 
 [source,bash] 
 ----
 python manage.py fill_fake_data
