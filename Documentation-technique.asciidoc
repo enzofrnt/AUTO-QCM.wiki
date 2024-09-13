@@ -1,0 +1,73 @@
+= Documentation Technique pour la Configuration Docker Compose
+
+== Introduction
+
+Ce document fournit une rapide documentation technique pour la configuration Docker Compose suivante, qui définit deux services : **auto_qcm_python** et **auto_qcm_db**.
+
+== Aperçu des Services
+
+=== auto_qcm_python
+
+Ce service correspond à l'application Python de *auto_qcm*, qui est construite à partir d'un Dockerfile et dépend du service de base de données.
+
+=== auto_qcm_db
+
+Ce service correspond à la base de données PostgreSQL utilisée par l'application *auto_qcm_python*.
+
+== Détails de la Configuration
+
+=== Service **auto_qcm_python**
+
+- **container_name** : `auto_qcm_python`
+- **build** :
+  - **context** : `../`
+  - **dockerfile** : `Dockerfile`
+  - **target** : `${env}`
+- **depends_on** :
+  - `auto_qcm_db`
+- **env_file** :
+  - `.env`
+- **volumes** :
+  - `../auto_qcm:/app`
+- **ports** :
+  - `"8000:8000"`
+
+****Explications****
+
+* **container_name** : Définit le nom du conteneur Docker pour ce service.
+* **build** :
+  * **context** : Spécifie le chemin du contexte de construction, ici le répertoire parent `../`.
+  * **dockerfile** : Indique le Dockerfile à utiliser pour la construction.
+  * **target** : Définit la cible (stage) de construction dans le Dockerfile, basée sur la variable d'environnement `${env}`.
+* **depends_on** : Indique que ce service dépend du service `auto_qcm_db` pour garantir que la base de données est prête avant de démarrer.
+* **env_file** : Charge les variables d'environnement à partir du fichier `.env`.
+* **volumes** : Monte le répertoire `../auto_qcm` de l'hôte vers `/app` dans le conteneur.
+* **ports** : Mappe le port `8000` de l'hôte vers le port `8000` du conteneur.
+
+=== Service **auto_qcm_db**
+
+- **container_name** : `auto_qcm_db`
+- **image** : `postgres:13`
+- **environment** :
+  - `POSTGRES_USER`: `root`
+  - `POSTGRES_PASSWORD`: `root`
+  - `POSTGRES_DB`: `root`
+- **ports** :
+  - `"5432:5432"`
+- **volumes** :
+  - `./database:/var/lib/postgresql/data`
+
+****Explications****
+
+* **container_name** : Définit le nom du conteneur Docker pour ce service.
+* **image** : Utilise l'image Docker officielle de PostgreSQL version 13.
+* **environment** :
+  * **POSTGRES_USER** : Nom d'utilisateur de la base de données, ici `root`.
+  * **POSTGRES_PASSWORD** : Mot de passe pour l'utilisateur `root`.
+  * **POSTGRES_DB** : Nom de la base de données initiale à créer.
+* **ports** : Mappe le port `5432` de l'hôte vers le port `5432` du conteneur.
+* **volumes** : Monte le répertoire `./database` de l'hôte vers `/var/lib/postgresql/data` dans le conteneur pour la persistance des données.
+
+== Conclusion
+
+Cette configuration Docker Compose permet de déployer une application Python avec une base de données PostgreSQL de manière cohérente et reproductible, facilitant ainsi le développement et le déploiement.
