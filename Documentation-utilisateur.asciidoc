@@ -31,6 +31,7 @@ Accédez au répertoire cloné :
 cd ./AUTO-QCM
 cd ./deploiement-dev
 ----
+_À savoir que pour le moment l'environnement de production n'est pas disponible, le projet étant dans une phase préliminaire de développement._
 
 
 Utilisez docker pour installer les dépendances requises :
