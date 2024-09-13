@@ -67,12 +67,12 @@ localhost:8000
 ----
 
 Un étudiant :
-id : Moquette
-mdp : Moquette31
+ * id : Moquette
+ * mdp : Moquette31
 
 Un professeur :
-id : Nathan
-mdp : TheBest31
+ * id : Nathan
+ * mdp : TheBest31
 
 === Fonctionnalités Principales
 
