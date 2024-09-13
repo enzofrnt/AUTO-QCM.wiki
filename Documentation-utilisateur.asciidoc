@@ -1,3 +1,5 @@
+⚠️ CE PROJET EST EN COURS DE DÉVELOPPEMENT ET N'EST PAS ENCORE COMPLÈTEMENT FONCTIONNEL
+
 = Documentation Utilisateur - AUTO-QCM
 
 == Introduction
@@ -15,6 +17,7 @@ Avant de commencer, assurez-vous que vous disposez des éléments suivants :
 
 
 Ouvrez votre terminal et exécutez la commande suivante pour cloner le dépôt :
+
 [source,bash]
 ----
 git clone https://github.com/enzofrnt/AUTO-QCM.git
@@ -22,6 +25,7 @@ git clone https://github.com/enzofrnt/AUTO-QCM.git
 
 
 Accédez au répertoire cloné :
+
 [source,bash]
 ----
 cd ./AUTO-QCM
@@ -30,41 +34,56 @@ cd ./deploiement-dev
 
 
 Utilisez docker pour installer les dépendances requises :
+
 [source,bash]
 ----
 docker compose up -d --build
 ----
 
-Ensuite, dans le conteneur python, il faut utiliser la commande suivante pour remplir la base de données avec des données factice : 
+Ensuite, dans le conteneur python, il faut utiliser la commande suivante pour remplir la base de données avec des données factices : 
+
 [source,bash] 
 ----
 python manage.py fill_fake_data
 ----
 
+Pour cela, deux options s’offrent à vous : soit utiliser l’application Docker Desktop, accéder au conteneur et à l’onglet “Exec”, en veillant à sélectionner `bash` (vous serez par défaut en `sh`), soit utiliser la commande suivante, puis entrer la commande :
+
+[source,bash] 
+----
+docker exec -it auto_qcm_python /bin/bash
+----
+
+
 == Utilisation
 
 === Lancer l'application
 
-Pour accéder l'application, rendez vous sur la page suivante :
-[source,]
+Pour accéder l'application, rendez-vous sur la page suivante :
+
+[source,bash]
 ----
 localhost:8000
 ----
 
+Un étudiant :
 id : Moquette
-
 mdp : Moquette31
+
+Un professeur :
+id : Nathan
+mdp : TheBest31
 
 === Fonctionnalités Principales
 
-* **Connexion** : Connectez vous avec vos identifiants, en fonction de votre statut (étudiant ou enseignants), vous aurez accès à différentes pages
+* **Connexion** : Connectez-vous avec vos identifiants, en fonction de votre statut (étudiant ou enseignants), vous aurez accès à différentes pages
 * **Créer une question** (uniquement enseignants) : Créez des questions, précisez les réponses et donnez les coefficients. Vous pouvez aussi ajouter des tags pour catégoriser.
 * **Création de QCM** (uniquement enseignants) : Créez des questionnaires en ajoutant des questions déjà créées.
-* **Consulter la liste de question** (uniquement enseignants) : Consultez toutesles questions créées par les enseignants.
+* **Consulter la liste de question** (uniquement enseignants) : Consultez toutes les questions créées par les enseignants.
 * **Exporter un QCM** (uniquement enseignants) : Vous pouvez exporter le QCM sous la forme d'un QCM importable dans Moodle.
 * **Consulter le tableau de bord (version enseignant)** : Vous pouvez accéder aux QCM que vous avez créés, à vos questions, un calendrier pour voir vos QCM.
 * **Consulter le tableau de bord (version étudiant)** : Vous pouvez accéder à vos notes, vos QCM effectués et à diverses statistiques.
-* **Consulter le tableau de bord d'un étudiant** (uniquement enseignants) : A l'aide d'une fonction de recherche, vous pouvez consulter le tableau de bord d'un étudiant.
+* **Consulter le tableau de bord d'un étudiant** (uniquement enseignants) : À l'aide d'une fonction de recherche, vous pouvez consulter le tableau de bord d'un étudiant.
 
 === Interface Utilisateur
 
