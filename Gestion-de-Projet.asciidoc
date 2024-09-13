@@ -23,7 +23,7 @@ Kilian
 
 Nathan
 
-Anthony
+Anthony (nouveau à l'IUT) a découvert des nouvelles technologies comme Django, Docker et WSL. Il a pu aussi s'acclimater à la mise en place et du fonctionnement de la gestion de projet en méthode agile au sein de l'IUT, qui pour lui était différent au sein de son ancien établissement. Il a participé à la documentation. Et il a aidé Enzo sur la mise en place du LaTeX quand on veut écrire par exemple des formules mathématiques dans une question, avec une prévisualisation.
 
 Lois s'est concentré sur le front de la page d'accueil et la création des maquettes de l'application (design et code) et a commencé une issue backend qui sera poursuivi au sprint 2
 
