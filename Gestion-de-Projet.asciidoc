@@ -25,7 +25,7 @@ Nathan
 
 Anthony
 
-Lois
+Lois s'est concentré sur le front de la page d'accueil et la création des maquettes de l'application (design et code) et a commencé une issue backend qui sera poursuivi au sprint 2
 
 == Retour d’expérience du Projet
 
