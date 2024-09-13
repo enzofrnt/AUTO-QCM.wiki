@@ -17,11 +17,11 @@ Sur cette page, vous retrouverez toute la gestion de projet de notre projet de S
 
 Enzo, c'est concentré sur la gestion du Git, aidé Anthony à découvrir les différentes technologies du projet puisqu'il est nouveau à l'IUT ainsi que sur le CRUS des Questions et le LaTEx avec Anthony. Le travail a été réalisé et tout s'est bien passé.
 
-Alexis
+Alexi
 
 Kilian
 
-Nathan
+Nathan s'est occupé de l'export de questions et de qcm au format moodle xml pour importer des questions pour faire des qcm sur Webetud, ainsi que du CRUD des QCM
 
 Anthony (nouveau à l'IUT) a découvert des nouvelles technologies comme Django, Docker et WSL. Il a pu aussi s'acclimater à la mise en place et du fonctionnement de la gestion de projet en méthode agile au sein de l'IUT, qui pour lui était différent au sein de son ancien établissement. Il a participé à la documentation. Et il a aidé Enzo sur la mise en place du LaTeX quand on veut écrire par exemple des formules mathématiques dans une question, avec une prévisualisation.
 
