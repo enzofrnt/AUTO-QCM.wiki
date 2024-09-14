@@ -17,7 +17,7 @@ Sur cette page, vous retrouverez toute la gestion de projet de notre projet de S
 
 Enzo, s'est concentré sur la gestion du Git, aidé Anthony à découvrir les différentes technologies du projet puisqu'il est nouveau à l'IUT ainsi que sur le CRUS des Questions et le LaTEx avec Anthony. Le travail a été réalisé et tout s'est bien passé.
 
-Alexi
+Alexi a créer la page de connexion et la page de tableau de bord enseignant. Il s'est également concentré sur les redirections et les accès aux pages selon le rôle de l'utilisateur.
 
 Kilian a commencé à rédiger la documentation utilisateur ainsi que la page de contact et d'aide de l'application. Il poursuivra pendant le sprint 2 sur la page du tableau de bord étudiant. 
 
