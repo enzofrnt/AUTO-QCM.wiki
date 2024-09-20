@@ -31,8 +31,10 @@ Lois s'est concentré sur le front de la page d'accueil et la création des maqu
 
 Enzo a gérer le Git et a mis en place le système de génération par IA des questions qui nécessitera quelques ajustements.
 
-Alexi a améliorer le dashboard enseignant en corrigeant le calendrier, en permettant de cliquer sur les qcm pour les modifier. Il a également crée un module pour voir les qcm avec les questions de l'enseignant utilisateur et permettre de voir toutes les réponses et afficher la correction. Il a également corriger quelques soucis lié au changement de nom de model de profile vers utilisateur.
+Alexi a améliorer le dashboard enseignant en corrigeant le calendrier, en permettant de cliquer sur les qcm pour les modifier. Il a également crée un module pour voir les qcm avec les questions de l'enseignant utilisateur et permettre de voir toutes les réponses et afficher la correction. Il a également corriger quelques soucis lié au changement de nom de modèle de profile vers utilisateur.
+
+Nathan s'est occupé du formulaire de réponse des qcm ainsi que de la correction des réponses des qcm avec les notes. Pour la création de ces formulaires il a du modifié et créé de nouveaux modèles pour bien stocker les réponses des qcms.
 
 == Retour d’expérience du Projet
 
-__Sera remplir à la fin du projet.__
+__Sera rempli à la fin du projet.__
