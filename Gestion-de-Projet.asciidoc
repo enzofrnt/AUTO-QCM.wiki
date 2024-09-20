@@ -27,6 +27,10 @@ Anthony (nouveau à l'IUT) a découvert des nouvelles technologies comme Django,
 
 Lois s'est concentré sur le front de la page d'accueil et la création des maquettes de l'application (design et code) et a commencé une issue backend qui sera poursuivi au sprint 2
 
+== Retour d’expérience du Sprint 2
+
+Enzo à gérer le Git et a mis ne place le système de génération par IA des questions qui nécessitera quelques ajustements.
+
 == Retour d’expérience du Projet
 
 __Sera remplir à la fin du projet.__
