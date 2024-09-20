@@ -35,6 +35,8 @@ Alexi a améliorer le dashboard enseignant en corrigeant le calendrier, en perme
 
 Nathan s'est occupé du formulaire de réponse des qcm ainsi que de la correction des réponses des qcm avec les notes. Pour la création de ces formulaires il a du modifié et créé de nouveaux modèles pour bien stocker les réponses des qcms.
 
+Kilian a continué le dashboard étudiant, qui permet maintenant d'accéder aux corrections des QCM que l'étudiant a effectué. Par la suite il remplira le dashboard avec des statistiques sur les réponses.
+
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
