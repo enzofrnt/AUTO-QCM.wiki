@@ -37,7 +37,9 @@ Nathan s'est occupé du formulaire de réponse des qcm ainsi que de la correctio
 
 Kilian a continué le dashboard étudiant, qui permet maintenant d'accéder aux corrections des QCM que l'étudiant a effectué. Par la suite il remplira le dashboard avec des statistiques sur les réponses.
 
-Anthony a appris comment faire les couleur en bootstrap, et il a amélioré le script JavaScript du mode sombre (toujours en cours). Et il a aussi découvert AMC avec Loïs. 
+Anthony a fait une monté de compétence en Bootstrap, et il a amélioré le script JavaScript du mode sombre (toujours en cours). Et il a aussi découvert AMC avec Loïs. 
+
+Loïs a corrigé la fonction convertion Latek en faisant des tests sur le logiciel AMC et il a guidé Anthony dans son fix du theme sombre (expliquer le code correspondant, montrer les bases de bootstrap...)
 
 == Retour d’expérience du Projet
 
