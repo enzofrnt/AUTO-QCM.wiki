@@ -39,7 +39,7 @@ Kilian a continué le dashboard étudiant, qui permet maintenant d'accéder aux 
 
 Anthony a fait une monté de compétence en Bootstrap, et il a amélioré le script JavaScript du mode sombre (toujours en cours). Et il a aussi découvert AMC avec Loïs. 
 
-Loïs a corrigé la fonction convertion Latek en faisant des tests sur le logiciel AMC et il a guidé Anthony dans son fix du theme sombre (expliquer le code correspondant, montrer les bases de bootstrap...)
+Loïs a corrigé la fonction conversion Latek en faisant des tests sur le logiciel AMC et il a guidé Anthony dans son fix du thème sombre (expliquer le code correspondant, montrer les bases de Bootstrap)
 
 == Retour d’expérience du Projet
 
