@@ -47,6 +47,8 @@ Enzo a ajouté un composant Question, qui peut être réutilisé dans d’autres
 
 Nathan s'est occupé de la mise à jour du système d'utilisateurs pour mieux distinguer les enseignants et les étudiants ainsi que permettre de trier par promotion ou groupe de TP. Il a aussi créé le modèle des plages de temps qui permet de choisir la plage de temps pendant lequel un qcm est disponible pour une promotion et un groupe de TP
 
+Anthony est dans la continuité du sprint 2, donc dans la résolution des bugs du thème sombre.
+ 
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
