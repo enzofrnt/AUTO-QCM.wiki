@@ -50,7 +50,9 @@ Nathan s'est occupé de la mise à jour du système d'utilisateurs pour mieux di
 Anthony est dans la continuité du sprint 2, donc dans la résolution des bugs du thème sombre.
 
 Kilian à peaufiné le dashboard étudiant, il affiche maintenant une courbe de progression. Résolution de bugs aussi.
- 
+
+Alexi a améliorer le tableau de bord enseignant avec le travail de Nathan sur les plages. Il a également crée des pages d'erreur personnalisé tel que la page 404 ou 500. Il a également corrigé différents bugs sur l'application lié aux accès aux pages selon le rôle de l'utilisateur et aussi lié aux changements sur les groupes.
+
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
