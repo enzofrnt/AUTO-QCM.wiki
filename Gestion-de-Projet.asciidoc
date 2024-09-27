@@ -45,6 +45,8 @@ Loïs a corrigé la fonction conversion Latek en faisant des tests sur le logici
 
 Enzo a ajouté un composant Question, qui peut être réutilisé dans d’autres composants afin de faciliter l’affichage des questions. Il a également mis en place l’infrastructure pour la production, permettant ainsi à l’application d’être déployée. Cependant, il reste encore du travail pour rendre l’application complètement fonctionnelle en environnement de production.
 
+Nathan s'est occupé de la mise à jour du système d'utilisateurs pour mieux distinguer les enseignants et les étudiants ainsi que permettre de trier par promotion ou groupe de TP. Il a aussi créé le modèle des plages de temps qui permet de choisir la plage de temps pendant lequel un qcm est disponible pour une promotion et un groupe de TP
+
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
