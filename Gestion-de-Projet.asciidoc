@@ -41,6 +41,10 @@ Anthony a fait une monté de compétence en Bootstrap, et il a amélioré le scr
 
 Loïs a corrigé la fonction conversion Latek en faisant des tests sur le logiciel AMC et il a guidé Anthony dans son fix du thème sombre (expliquer le code correspondant, montrer les bases de Bootstrap)
 
+== Retour d’expérience du Sprint 3
+
+Enzo a ajouté un composant Question, qui peut être réutilisé dans d’autres composants afin de faciliter l’affichage des questions. Il a également mis en place l’infrastructure pour la production, permettant ainsi à l’application d’être déployée. Cependant, il reste encore du travail pour rendre l’application complètement fonctionnelle en environnement de production.
+
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
