@@ -1,0 +1,30 @@
+:doctype: book
+:toc: left
+:toc-title: Table des matières
+:sectnums:
+
+Date: 02-10-2024
+
+Sur cette page de Wiki, vous retrouverez tous les test du projet.
+Des test Django ont été mis en place et sont executable en mode dev
+
+---
+
+== Models
+
+=== QCM
+
+-Protocole des tests:
+[role="method"]
+`test_create_tag_with_valid_data` : Vérifie que la création d'un tag avec un nom et une couleur valides fonctionne correctement.
+
+`test_default_color_value` : Vérifie que la valeur par défaut de la couleur est bien #FFFFFF.
+
+`test_str_representation` : Assure que la méthode \\__str__ retourne correctement le nom du tag.
+
+`test_name_max_length` : Vérifie que la limite de longueur du champ name (50 caractères) est respectée.
+
+`test_invalid_color_format` : Vérifie que le format hexadécimal de la couleur est validé.
+
+
+
