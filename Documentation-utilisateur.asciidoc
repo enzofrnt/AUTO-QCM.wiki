@@ -34,7 +34,7 @@ cd ./deploiement-dev
 _À savoir que pour le moment l'environnement de production n'est pas disponible, le projet étant dans une phase préliminaire de développement._
 
 
-Si vous souhaitez utiliser les fonctionnalitées d'IA, il vous faudra avant de passer à l'étape suivante ajoutée la clef API dans le fichier `.evn` qui se trouve dans `deploiement-dev`.
+Si vous souhaitez utiliser les fonctionnalitées d'IA, il vous faudra avant de passer à l'étape suivante ajoutée la clef API dans le fichier `.env` qui se trouve dans `deploiement-dev`.
 [source,bash]
 ----
 env=dev
