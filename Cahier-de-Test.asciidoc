@@ -276,3 +276,59 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Par défaut, cela doit retourner "testuser - False", après ajout, cela doit retourner "testuser - True".
 | Date: 02-10-2024, Résultat: Réussi
 |===
+
+== Views
+
+=== CustomAdminView
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès à la vue admin personnalisée pour le superutilisateur
+| Vérifier que le superutilisateur peut accéder à la vue admin.
+| En utilisant `test_custom_admin_view_access_superuser`, nous connectons un superutilisateur et accédons à la vue admin.
+| Le statut de la réponse doit être 200 et le template utilisé doit être "admin.html".
+| Date: 03-10-2024, Résultat: Réussi
+
+| Test d'accès à la vue admin personnalisée pour un utilisateur normal
+| Vérifier que l'utilisateur normal est redirigé.
+| En utilisant `test_custom_admin_view_access_normal_user`, nous connectons un utilisateur normal et tentons d'accéder à la vue admin.
+| Le statut de la réponse doit être 302 (redirection) vers la page de connexion.
+| Date: 03-10-2024, Résultat: Réussi
+
+| Test de la méthode POST de la vue admin personnalisée
+| Vérifier que la méthode POST fonctionne pour le superutilisateur.
+| En utilisant `test_custom_admin_view_post_method`, nous connectons un superutilisateur et envoyons une requête POST à la vue admin.
+| Le statut de la réponse doit être 200 et le template utilisé doit être "admin.html".
+| Date: 03-10-2024, Résultat: Réussi
+
+| Test de la méthode GET de la vue admin personnalisée
+| Vérifier que la méthode GET fonctionne pour le superutilisateur.
+| En utilisant `test_custom_admin_view_get_method`, nous connectons un superutilisateur et accédons à la vue admin.
+| Le statut de la réponse doit être 200 et le template utilisé doit être "admin.html".
+| Date: 03-10-2024, Résultat: Réussi
+|===
+
+=== ChangePasswordView
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de redirection pour l'utilisateur non connecté
+| Vérifier que l'utilisateur est redirigé vers la page de connexion lorsqu'il n'est pas connecté.
+| En utilisant `test_change_password_view_not_logged_in`, nous déconnectons l'utilisateur et accédons à la vue de changement de mot de passe.
+| L'utilisateur doit être redirigé vers la page de connexion avec `?next` pour revenir à la vue de changement de mot de passe.
+| Date: 03-10-2024, Résultat: Réussi
+
+| Test de changement de mot de passe valide
+| Vérifier que le changement de mot de passe fonctionne avec des données valides.
+| En utilisant `test_change_password_valid`, nous envoyons un POST avec les anciens et nouveaux mots de passe.
+| L'utilisateur doit être redirigé vers la page d'accueil et pouvoir se reconnecter avec le nouveau mot de passe. Un message de succès doit être affiché.
+| Date: 03-10-2024, Résultat: Réussi
+
+| Test de changement de mot de passe avec des données invalides
+| Vérifier que le changement de mot de passe échoue avec des données invalides.
+| En utilisant `test_change_password_invalid`, nous envoyons un POST avec un ancien mot de passe incorrect.
+| Le formulaire doit être rendu à nouveau avec des erreurs et le template "login.html" doit être utilisé.
+| Date: 03-10-2024, Résultat: Réussi
+|===
