@@ -4,7 +4,7 @@
 :toc-title: Table des matières
 :sectnums:
 
-Date: 02-10-2024
+Date: 04-10-2024
 
 Sur cette page de Wiki, vous retrouverez tous les tests du projet.
 Des tests Django ont été mis en place et sont exécutables en mode dev.
