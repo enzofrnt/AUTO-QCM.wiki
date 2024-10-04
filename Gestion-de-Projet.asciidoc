@@ -66,6 +66,8 @@ Kilian à réadapté le dashboard étudiant suite à des changements dans les mo
 
 Nathan s'est occupé d'améliorer l'interface de réponse aux qcm, ainsi que la logique derrière la correction, ainsi que de fixer des bugs sur l'ajout de formulaires dans les formset. Il a aussi ajouté une page avant d'accéder aux qcms, et une redirection vers celle ci, si le qcm n'est pas accesible
 
+Loïs s'est occupé d'améliorer l'aspect du logiciel tel que le thème sombre, ainsi que simplifier l'interface de création de QCM en le decoupant en plusieurs étape (encore en cours de développement).
+
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
