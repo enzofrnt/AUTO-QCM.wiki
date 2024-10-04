@@ -51,7 +51,7 @@ Utilisez docker pour installer les dépendances requises :
 docker compose up -d --build
 ----
 
-Ensuite, dans le conteneur python, il faut utiliser la commande suivante pour remplir la base de données avec des données factices : 
+Ensuite, si vous souhaitez remplir la base de données avec des données factices (seulement en environnement de dev) dans le conteneur python, il faut utiliser la commande suivante pour remplir la base de données avec des données factices : 
 
 [source,bash] 
 ----
@@ -77,13 +77,23 @@ Pour accéder l'application, rendez-vous sur la page suivante :
 localhost:8000
 ----
 
+Si vous avez `fill_fake_data`:
+
 Un étudiant :
- * id : Moquette
- * mdp : Moquette31
+
+* id : Moquette
+* mdp : Moquette31
 
 Un professeur :
- * id : Nathan
- * mdp : TheBest31
+
+* id : Nathan
+* mdp : TheBest31
+
+Sinon un compte administrateur est disponible, mais il faudra changer son mot de passe obligatoirement.
+L'Admin :
+
+* id : admin
+* mdp : changeme
 
 === Fonctionnalités Principales
 
