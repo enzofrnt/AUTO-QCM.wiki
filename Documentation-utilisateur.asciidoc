@@ -44,8 +44,6 @@ OPEN_AI_TOKEN=<votre_clef>
 
 ----
 
-**Environnement de production*
-
 Pour déployer l'application en environnement de production il y des élément supplémentaire à ajouter dans le fichier `.env` qui se trouve dans `deploiement-prod` :
 
 [source,bash]
@@ -92,7 +90,7 @@ Pour accéder l'application, rendez-vous sur la page suivante :
 localhost:8000
 ----
 
-Si vous avez `fill_fake_data`:
+Si vous avez utilisé `fill_fake_data`:
 
 Un étudiant :
 
