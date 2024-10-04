@@ -22,31 +22,31 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que la création d'un QCM fonctionne correctement et que les attributs sont définis comme attendu.
 | En utilisant la méthode `test_qcm_creation`, nous créons un QCM et vérifions ses attributs.
 | Les attributs `titre`, `description`, `creator` et `date_modif` du QCM doivent correspondre aux valeurs assignées lors de sa création.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la mise à jour de la date de modification
 | S'assurer que la date de modification est mise à jour lors de la sauvegarde d'un QCM.
 | En modifiant le titre du QCM et en appelant la méthode `save()`, nous vérifions que la `date_modif` a changé.
 | La `date_modif` doit être différente de la valeur antérieure après la sauvegarde.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test du nombre de questions
 | Vérifier que la méthode `number_of_questions` retourne le bon nombre de questions dans le QCM.
 | En utilisant la méthode `test_number_of_questions`, nous appelons la méthode sur le QCM et comparons le résultat à la valeur attendue.
 | La méthode doit retourner le nombre correct de questions, qui est 2 dans ce cas.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la conversion en XML
 | S'assurer que la conversion d'un QCM en XML fonctionne correctement.
 | En utilisant la méthode `test_convert_to_xml`, nous comparons le résultat de `convertToXml()` du QCM avec un XML attendu.
 | Le XML généré doit correspondre au format attendu contenant les questions.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la conversion en LaTeX
 | Vérifier que le QCM peut être converti en LaTeX correctement.
 | En utilisant la méthode `test_convert_to_latex`, nous vérifions que le contenu LaTeX généré contient les éléments attendus des questions et réponses.
 | Le contenu LaTeX doit inclure la structure de document et les réponses correctes et incorrectes.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === Plage
@@ -58,7 +58,7 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que la création d'une plage avec des dates valides fonctionne correctement.
 | En utilisant la méthode `test_create_plage_valid`, nous créons une plage et vérifions ses attributs.
 | La plage doit être une instance de `Plage` et les attributs doivent correspondre aux valeurs assignées.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la validation des dates invalides
 | S'assurer que la validation échoue lorsque la date de début n'est pas antérieure à la date de fin.
@@ -70,7 +70,7 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que la méthode `__str__` retourne la représentation correcte d'une plage.
 | En utilisant la méthode `test_str_method`, nous créons une plage et vérifions la sortie de la méthode `__str__`.
 | La représentation de la plage doit être au format attendu, incluant les noms des groupes et les dates.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === Question
@@ -82,37 +82,37 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que la création d'une question fonctionne correctement et que les attributs sont définis comme attendu.
 | En utilisant la méthode `test_question_creation`, nous créons une question et vérifions ses attributs.
 | La question doit être une instance de `Question` et ses attributs doivent correspondre aux valeurs assignées.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la récupération des réponses correctes
 | S'assurer que la méthode `get_correct_answers` retourne uniquement les réponses correctes.
 | En utilisant la méthode `test_get_correct_answers`, nous appelons la méthode et vérifions la liste des réponses.
 | La méthode doit retourner uniquement la réponse correcte.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test du nombre de réponses correctes
 | Vérifier que la propriété `number_of_correct_answers` retourne le bon nombre de réponses correctes.
 | En utilisant la méthode `test_number_of_correct_answers`, nous accédons à la propriété et vérifions sa valeur.
 | La propriété doit retourner 1, car il y a une réponse correcte.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la conversion en XML
 | Vérifier que la conversion d'une question en XML fonctionne correctement.
 | En utilisant la méthode `test_convert_to_xml`, nous appelons `convertToXml()` et vérifions le contenu du XML.
 | Le XML généré doit contenir les éléments attendus pour une question.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la conversion en XML pour téléchargement
 | Vérifier que la conversion d'une question en XML pour le téléchargement fonctionne correctement.
 | En utilisant la méthode `test_convert_to_xml_single`, nous appelons `convertToXmlSingle()` et vérifions le contenu du XML.
 | Le XML généré doit contenir les éléments attendus pour une question multichoice.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la méthode __str__
 | Vérifier que la méthode `__str__` retourne la représentation correcte d'une question.
 | En utilisant la méthode `test_str_method`, nous créons une question et vérifions la sortie de la méthode `__str__`.
 | La représentation de la question doit être le texte de la question.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === Réponse
@@ -124,25 +124,25 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que la méthode `__str__` retourne la chaîne correcte pour une réponse.
 | En utilisant la méthode `test_str_representation`, nous comparons la sortie de la méthode `__str__` avec le texte de la réponse.
 | La représentation de la réponse doit correspondre au texte de la réponse (correcte ou incorrecte).
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la conversion en XML pour une réponse correcte
 | Vérifier que la conversion en XML d'une réponse correcte fonctionne correctement.
 | En utilisant la méthode `test_convertToXml_correct_answer`, nous comparons la sortie de `convertToXml()` avec le XML attendu.
 | Le XML généré doit indiquer que la réponse est correcte (fraction de 100.0).
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la conversion en XML pour une réponse incorrecte
 | Vérifier que la conversion en XML d'une réponse incorrecte fonctionne correctement.
 | En utilisant la méthode `test_convertToXml_incorrect_answer`, nous comparons la sortie de `convertToXml()` avec le XML attendu.
 | Le XML généré doit indiquer que la réponse est incorrecte (fraction de 0).
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la conversion en XML avec plusieurs réponses correctes
 | Vérifier que la conversion en XML fonctionne correctement lorsque plusieurs réponses correctes sont possibles.
 | En utilisant la méthode `test_convertToXml_multiple_correct_answers`, nous ajoutons une réponse correcte et vérifions le XML de la réponse originale.
 | Le XML généré doit indiquer une fraction correcte basée sur le nombre total de réponses correctes.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === ReponseQCM
@@ -154,31 +154,31 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que l'instance de `ReponseQCM` est correctement créée.
 | En utilisant la méthode `test_reponse_qcm_creation`, nous vérifions que les attributs de l'instance sont corrects.
 | L'instance doit être une instance de `ReponseQCM`, et les utilisateurs et QCM doivent correspondre aux valeurs attendues.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test du calcul du score pour les réponses du QCM
 | Vérifier que le score est calculé correctement pour les réponses fournies au QCM.
 | En utilisant la méthode `test_score_calculation`, nous comparons le score calculé avec le score attendu.
 | Le score doit être égal à la somme des notes des questions correctes.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test du calcul du score maximum pour le QCM
 | Vérifier que le score maximum est calculé correctement pour le QCM.
 | En utilisant la méthode `test_score_max_calculation`, nous vérifions que le score maximum correspond à la somme des notes de toutes les questions.
 | Le score maximum doit correspondre à la somme des notes des questions du QCM.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la représentation en chaîne de l'instance ReponseQCM
 | Vérifier que la méthode `__str__` retourne la chaîne correcte.
 | En utilisant la méthode `test_string_representation`, nous comparons la sortie de la méthode `__str__` avec le format attendu.
 | La représentation en chaîne doit inclure le nom de l'utilisateur et le titre du QCM.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la durée de réponse
 | Vérifier que la durée de réponse est calculée correctement.
 | En utilisant la méthode `test_duree_test`, nous comparons la durée calculée avec la durée attendue.
 | La durée doit être égale à la différence entre `date_fin_reponse` et `date_debut`.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === ReponseQuestion
@@ -196,19 +196,19 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que le score est calculé correctement pour les réponses fournies à la question.
 | En utilisant la méthode `test_score_calculation`, nous vérifions que le score correspond à celui attendu après avoir évalué les réponses.
 | Le score doit être 0 car il y a une réponse correcte et une incorrecte.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test du score avec seulement une réponse incorrecte
 | Vérifier que le score reste à zéro lorsque toutes les réponses sont incorrectes.
 | En utilisant la méthode `test_score_with_only_incorrect_answer`, nous supprimons la réponse correcte et vérifions le score.
 | Le score doit être égal à 0.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test du score avec seulement une réponse correcte
 | Vérifier que le score est maximum lorsque seule la réponse correcte est fournie.
 | En utilisant la méthode `test_score_with_only_correct_answer`, nous supprimons la réponse incorrecte et vérifions le score.
 | Le score doit être égal à la note de la question.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === Tag
@@ -220,31 +220,31 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que la création d'un tag valide fonctionne comme prévu.
 | En utilisant la méthode `test_tag_creation`, nous créons un tag valide et vérifions ses attributs.
 | Le tag doit être une instance de Tag et avoir le nom et la couleur corrects.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la méthode __str__
 | Vérifier que la méthode `__str__` retourne le nom du tag.
 | En utilisant la méthode `test_str_method`, nous comparons la sortie de la méthode `__str__` avec le nom attendu.
 | La sortie doit être "Tag Test".
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la couleur par défaut
 | Vérifier que la couleur par défaut est bien assignée lorsqu'aucune couleur n'est fournie.
 | En utilisant la méthode `test_color_default`, nous créons un tag sans spécifier de couleur.
 | La couleur par défaut doit être "#FFFFFF".
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test d'un format de couleur hexadécimale invalide
 | Vérifier que la validation échoue pour un format de couleur invalide.
 | En utilisant la méthode `test_invalid_color_format`, nous tentons de créer un tag avec une couleur non valide.
 | Une exception ValidationError doit être levée lors de la validation.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test d'un format de couleur hexadécimale trop long
 | Vérifier que la validation échoue pour une couleur hexadécimale trop longue.
 | En utilisant la méthode `test_too_long_color`, nous tentons de créer un tag avec une couleur incorrecte.
 | Une exception ValidationError doit être levée lors de la validation.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === Utilisateur
@@ -256,25 +256,25 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que la propriété `is_tutor` fonctionne comme prévu.
 | En utilisant la méthode `test_is_tutor`, nous vérifions l'état de l'utilisateur par défaut, puis après l'ajout au groupe "Enseignant".
 | Par défaut, `is_tutor` doit être False, après ajout au groupe, il doit être True.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la propriété promotion
 | Vérifier que la propriété `promotion` renvoie le bon groupe de promotion.
 | En utilisant la méthode `test_promotion`, nous vérifions l'état de l'utilisateur par défaut et après ajout au groupe "BUT1".
 | Par défaut, la promotion doit être "Erreur", après ajout au groupe, elle doit être "BUT1".
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la propriété groupe
 | Vérifier que la propriété `groupe` renvoie le bon groupe de niveau.
 | En utilisant la méthode `test_groupe`, nous vérifions l'état de l'utilisateur par défaut et après ajout à différents groupes.
 | Par défaut, le groupe doit être "Erreur", après ajout au groupe "3A", il doit être "3A", etc.
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la méthode __str__
 | Vérifier que la méthode `__str__` retourne le bon format.
 | En utilisant la méthode `test_str_method`, nous vérifions l'état de l'utilisateur par défaut et après ajout au groupe "Enseignant".
 | Par défaut, cela doit retourner "testuser - False", après ajout, cela doit retourner "testuser - True".
-| Date: 02-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 == Views
@@ -288,25 +288,25 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que le superutilisateur peut accéder à la vue admin.
 | En utilisant `test_custom_admin_view_access_superuser`, nous connectons un superutilisateur et accédons à la vue admin.
 | Le statut de la réponse doit être 200 et le template utilisé doit être "admin.html".
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test d'accès à la vue admin personnalisée pour un utilisateur normal
 | Vérifier que l'utilisateur normal est redirigé.
 | En utilisant `test_custom_admin_view_access_normal_user`, nous connectons un utilisateur normal et tentons d'accéder à la vue admin.
 | Le statut de la réponse doit être 302 (redirection) vers la page de connexion.
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la méthode POST de la vue admin personnalisée
 | Vérifier que la méthode POST fonctionne pour le superutilisateur.
 | En utilisant `test_custom_admin_view_post_method`, nous connectons un superutilisateur et envoyons une requête POST à la vue admin.
 | Le statut de la réponse doit être 200 et le template utilisé doit être "admin.html".
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la méthode GET de la vue admin personnalisée
 | Vérifier que la méthode GET fonctionne pour le superutilisateur.
 | En utilisant `test_custom_admin_view_get_method`, nous connectons un superutilisateur et accédons à la vue admin.
 | Le statut de la réponse doit être 200 et le template utilisé doit être "admin.html".
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === ChangePasswordView
@@ -318,19 +318,19 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que l'utilisateur est redirigé vers la page de connexion lorsqu'il n'est pas connecté.
 | En utilisant `test_change_password_view_not_logged_in`, nous déconnectons l'utilisateur et accédons à la vue de changement de mot de passe.
 | L'utilisateur doit être redirigé vers la page de connexion avec `?next` pour revenir à la vue de changement de mot de passe.
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de changement de mot de passe valide
 | Vérifier que le changement de mot de passe fonctionne avec des données valides.
 | En utilisant `test_change_password_valid`, nous envoyons un POST avec les anciens et nouveaux mots de passe.
 | L'utilisateur doit être redirigé vers la page d'accueil et pouvoir se reconnecter avec le nouveau mot de passe. Un message de succès doit être affiché.
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de changement de mot de passe avec des données invalides
 | Vérifier que le changement de mot de passe échoue avec des données invalides.
 | En utilisant `test_change_password_invalid`, nous envoyons un POST avec un ancien mot de passe incorrect.
 | Le formulaire doit être rendu à nouveau avec des erreurs et le template "login.html" doit être utilisé.
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === CustomErrorViewsTest
@@ -342,13 +342,13 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que la vue de page non trouvée fonctionne correctement.
 | En utilisant `test_custom_page_not_found_view`, nous tentons d'accéder à une URL inexistante.
 | Le code de réponse doit être 404 et le template utilisé doit être `errors/404.html`.
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 
 | Test de la vue d'accès refusé (403)
 | Vérifier que la vue d'accès refusé fonctionne correctement pour un utilisateur sans permissions.
 | En utilisant `test_custom_permission_denied_view`, nous tentons d'accéder au tableau de bord de l'enseignant en tant qu'étudiant.
 | Le code de réponse doit être 403 et le template utilisé doit être `errors/403.html`.
-| Date: 03-10-2024, Résultat: Réussi
+| Date: 04-10-2024, Résultat: Réussi
 |===
 
 === DeleteMultipleQCMsViewTests
@@ -618,5 +618,221 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Vérifier que l'étudiant ne peut pas accéder à la vue de liste des QCM.
 | En utilisant `test_qcm_list_view_access_for_student`, l'utilisateur étudiant se connecte et tente d'accéder à la vue.
 | Le statut HTTP doit être 403, indiquant un accès interdit.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de création d'une question par un utilisateur non authentifié
+| Vérifier que les utilisateurs non authentifiés sont redirigés vers la page de connexion.
+| En utilisant `test_create_question_unauthenticated`, un utilisateur non connecté tente de créer une question.
+| L'utilisateur doit être redirigé vers la page de connexion avec le bon paramètre `next`.
+| Date: 04-10-2024, Résultat: À déterminer
+
+| Test de création d'une question avec des données invalides
+| Vérifier que le formulaire gère les erreurs de validation correctement lors de la création d'une question.
+| En utilisant `test_create_question_invalid_data`, l'enseignant connecté tente de créer une question avec un champ vide.
+| Des erreurs de formulaire doivent être présentes dans la réponse, spécifiquement pour le champ `nom`.
+| Date: 04-10-2024, Résultat: À déterminer
+|===
+
+=== CreateOrEditQuestionViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de création d'une question par un utilisateur non authentifié
+| Vérifier que les utilisateurs non authentifiés sont redirigés vers la page de connexion.
+| En utilisant `test_create_question_unauthenticated`, un utilisateur non connecté tente de créer une question.
+| L'utilisateur doit être redirigé vers la page de connexion avec le bon paramètre `next`.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de création d'une question avec des données invalides
+| Vérifier que le formulaire gère les erreurs de validation correctement lors de la création d'une question.
+| En utilisant `test_create_question_invalid_data`, l'enseignant connecté tente de créer une question avec un champ vide.
+| Des erreurs de formulaire doivent être présentes dans la réponse, spécifiquement pour le champ `nom`.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== DeleteQuestionViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de suppression d'une question par un enseignant authentifié
+| Vérifier qu'un enseignant authentifié peut supprimer une question.
+| En utilisant `test_delete_question_authenticated`, l'enseignant connecté supprime une question.
+| La question doit être supprimée de la base de données et l'utilisateur doit être redirigé vers la page de liste des questions.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de suppression d'une question par un utilisateur non authentifié
+| Vérifier que les utilisateurs non authentifiés sont redirigés vers la page de connexion.
+| En utilisant `test_delete_question_unauthenticated`, un utilisateur non connecté tente de supprimer une question.
+| L'utilisateur doit être redirigé vers la page de connexion avec le bon paramètre `next`.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de suppression d'une question inexistante
+| Vérifier que la suppression d'une question inexistante renvoie un statut 404.
+| En utilisant `test_delete_question_not_found`, l'enseignant connecté tente de supprimer une question avec un ID invalide.
+| La réponse doit renvoyer un statut 404 indiquant que la question n'existe pas.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== QuestionListViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès à la vue Question pour un enseignant
+| Vérifier que l'enseignant peut accéder à la liste des questions.
+| En utilisant `test_question_list_view_access_for_teacher`, l'utilisateur enseignant se connecte et accède à la vue.
+| Le statut HTTP doit être 200, le template utilisé doit être `questions/question_list.html`, et les questions doivent être présentes dans la réponse.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'accès à la vue Question pour un étudiant
+| Vérifier que l'étudiant ne peut pas accéder à la vue de liste des questions.
+| En utilisant `test_question_list_view_access_for_student`, l'utilisateur étudiant se connecte et tente d'accéder à la vue.
+| Le statut HTTP doit être 403, indiquant un accès interdit.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test du filtrage des questions par nom
+| Vérifier que les questions peuvent être filtrées par leur nom.
+| En utilisant `test_filter_questions_by_name`, l'enseignant connecté filtre les questions par le nom "Math".
+| La réponse doit contenir la question "Math" et ne pas contenir la question "Physique".
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de rendu des requêtes AJAX
+| Vérifier que les requêtes AJAX renvoient le bon contenu.
+| En utilisant `test_ajax_request_rendering`, l'enseignant connecté effectue une requête AJAX pour filtrer par "Math".
+| La réponse doit avoir un statut 200 et contenir la question "Math" dans le format JSON attendu.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== RemoveTagViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de suppression d'un tag par un enseignant authentifié
+| Vérifier qu'un enseignant peut supprimer un tag d'une question.
+| En utilisant `test_remove_tag_authenticated_teacher`, l'enseignant connecté tente de supprimer un tag.
+| L'utilisateur doit être redirigé vers la liste des questions, et le tag ne doit plus être associé à la question.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de suppression d'un tag par un étudiant authentifié
+| Vérifier qu'un étudiant ne peut pas supprimer un tag.
+| En utilisant `test_remove_tag_authenticated_student`, l'étudiant connecté tente de supprimer un tag.
+| L'accès doit être refusé avec un statut 403.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de suppression d'un tag sans authentification
+| Vérifier que l'accès est refusé si l'utilisateur n'est pas authentifié.
+| En utilisant `test_remove_tag_not_authenticated`, un utilisateur non connecté tente de supprimer un tag.
+| L'utilisateur doit être redirigé vers la page de connexion avec le bon paramètre `next`.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de suppression d'un tag pour une question inexistante
+| Vérifier le comportement lorsque la question n'existe pas.
+| En utilisant `test_remove_tag_question_not_found`, l'enseignant connecté tente de supprimer un tag d'une question inexistante.
+| L'utilisateur doit recevoir une erreur 404.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de suppression d'un tag inexistant
+| Vérifier le comportement lorsque le tag n'existe pas.
+| En utilisant `test_remove_tag_tag_not_found`, l'enseignant connecté tente de supprimer un tag inexistant.
+| L'utilisateur doit recevoir une erreur 404.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== QcmResponsesViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès sans authentification
+| Vérifier que l'utilisateur non authentifié est redirigé vers la page de connexion.
+| En utilisant `test_access_without_authentication`, l'utilisateur essaie d'accéder à la vue sans se connecter.
+| La réponse doit être un statut 302 (redirection vers la page de login).
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'accès avec authentification
+| Vérifier que l'utilisateur authentifié peut accéder à la vue.
+| En utilisant `test_access_with_authentication`, l'utilisateur se connecte et accède à la vue.
+| La réponse doit être un statut 200 et le template utilisé doit être `dashboard/reponse_qcm_dashboard.html`.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'affichage des réponses du QCM
+| Vérifier que les réponses du QCM sont correctement affichées dans le contexte.
+| En utilisant `test_qcm_responses_displayed`, l'utilisateur se connecte et accède à la vue.
+| Le contexte doit contenir le QCM et les réponses associées.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de QCM non trouvé
+| Vérifier l'accès à un QCM inexistant.
+| En utilisant `test_qcm_not_found`, l'utilisateur se connecte et essaie d'accéder à un QCM avec un ID inexistant.
+| La réponse doit être un statut 404, indiquant que le QCM n'existe pas.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== SaveGeneratedQuestionsViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès sans authentification
+| Vérifier que l'utilisateur non authentifié est redirigé vers la page de connexion.
+| En utilisant `test_access_without_authentication`, l'utilisateur essaie d'accéder à la vue sans se connecter.
+| La réponse doit être un statut 302 (redirection vers la page de login).
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'accès avec authentification
+| Vérifier que l'utilisateur authentifié peut accéder à la vue et sauvegarder des questions.
+| En utilisant `test_access_with_authentication`, l'utilisateur se connecte et envoie des données JSON pour créer des questions.
+| La réponse doit être un statut 200 et un message indiquant que les questions ont été sauvegardées avec succès.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'envoi de JSON invalide
+| Vérifier que l'envoi d'un JSON mal formé retourne une erreur.
+| En utilisant `test_invalid_json`, l'utilisateur se connecte et envoie un JSON invalide.
+| La réponse doit être un statut 400 avec un message d'erreur approprié.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== SearchStudentViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès pour l'enseignant
+| Vérifier que l'enseignant peut accéder à la vue de recherche d'étudiant.
+| En utilisant `test_search_student_access_teacher`, l'enseignant se connecte et accède à la vue avec une requête.
+| La réponse doit être un statut 200, et le modèle `search_student.html` doit être utilisé.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'accès pour l'étudiant
+| Vérifier que l'étudiant ne peut pas accéder à la vue de recherche d'étudiant.
+| En utilisant `test_search_student_access_student`, l'étudiant se connecte et essaie d'accéder à la vue.
+| La réponse doit être un statut 403 (Interdit).
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test sans requête de recherche
+| Vérifier que la réponse est vide lorsqu'il n'y a pas de requête.
+| En utilisant `test_search_student_without_query`, l'enseignant se connecte sans fournir de requête.
+| La réponse doit être un statut 200, et la liste des étudiants doit être vide.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test sans résultats de recherche
+| Vérifier que la liste des étudiants est vide lorsque la requête ne correspond à aucun étudiant.
+| En utilisant `test_search_student_no_results`, l'enseignant se connecte avec une requête qui n'existe pas.
+| La réponse doit être un statut 200, et la longueur de la liste des étudiants doit être 0.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de correspondance partielle
+| Vérifier que la recherche par correspondance partielle fonctionne.
+| En utilisant `test_search_student_partial_match`, l'enseignant se connecte avec une requête partielle.
+| La réponse doit être un statut 200, et le nom de l'étudiant doit être présent dans la réponse.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de redirection pour les utilisateurs non authentifiés
+| Vérifier que l'utilisateur non authentifié est redirigé vers la page de connexion.
+| En utilisant `test_redirect_unauthenticated_user`, l'utilisateur essaie d'accéder à la vue sans être connecté.
+| La réponse doit rediriger vers la page de connexion avec un statut 302.
 | Date: 04-10-2024, Résultat: Réussi
 |===
