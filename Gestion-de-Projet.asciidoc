@@ -58,9 +58,11 @@ Lois a améliorer la disposition de la page List-QCM et de la page de création 
 
 == Retour d’expérience du Sprint 4
 
-Enzo a mis en place l'envirronement de production et a corrigé quelque bug de l'application. IL a aussi mis en place les CI qui permettent de tester l'application à chaque push ou pull_request sur les bracnhes `main` et `dev` ainsi qu'une CI qui execute un lint sur le code pour garantir une qualité de code constante.
+Enzo a mis en place l'environnement de production et a corrigé quelque bug de l'application. IL a aussi mis en place les CI qui permettent de tester l'application à chaque push ou pull_request sur les branches `main` et `dev` ainsi qu'une CI qui exécute un lint sur le code pour garantir une qualité de code constante.
 
 Alexi a créer et ajouter tous les tests pour l'application. Et il a également écrit le cahier de test.
+
+Kilian à réadapté le dashboard étudiant suite à des changements dans les modèles, il s'est aussi occupé de régler des légers disfonctionnement.
 
 == Retour d’expérience du Projet
 
