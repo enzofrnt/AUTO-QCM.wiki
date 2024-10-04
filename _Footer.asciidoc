@@ -1,4 +1,8 @@
 = Projet AUTO-QCM
 
+Ici quelques maquettes réalisé avant le développement de l'application. Notez que le format d'écran est inexacte et que ces maquettes avait pour seuls but de guider les  développeurs. Certaines liberté on été prise depuis leurs créations.
+
+ 
+
 link:https://github.com/November304[Nathan Pagnucco] link:https://github.com/loispacqueteau[loispacqueteau] link:https://github.com/enzofrnt[Enzo Fournet] link:https://github.com/KeynoIX[Anthony DECLIPPEL] link:https://github.com/AlexiFon[
 Alexi Fontanilles] link:https://github.com/Kilianspore[Kilian Boivert]
