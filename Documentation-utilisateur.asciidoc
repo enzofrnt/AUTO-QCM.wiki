@@ -31,19 +31,32 @@ Accédez au répertoire cloné :
 cd ./AUTO-QCM
 #En environnement de dev:
 cd ./deploiement-dev
-#En environement -
+#En environement de prod:
+cd ./deploiement-prod
 ----
-_À savoir que pour le moment l'environnement de production n'est pas disponible, le projet étant dans une phase préliminaire de développement._
 
-
-Si vous souhaitez utiliser les fonctionnalitées d'IA, il vous faudra avant de passer à l'étape suivante ajoutée la clef API dans le fichier `.env` qui se trouve dans `deploiement-dev`.
+Si vous souhaitez utiliser les fonctionnalitées d'IA, il vous faudra avant de passer à l'étape suivante ajoutée la clef API dans le fichier `.env` qui se trouve dans `deploiement-dev` ou `deploiement-prod` :
 [source,bash]
 ----
-env=dev
+env=dev ou env=prod
 
 OPEN_AI_TOKEN=<votre_clef>
 
 ----
+
+### Environnement de production
+
+Pour déployer l'application en environnement de production il y des élément supplémentaire à ajouter dans le fichier `.env` qui se trouve dans `deploiement-prod` :
+
+[source,bash]
+----
+env=prod
+
+OPEN_AI_TOKEN=<votre_clef>
+
+DJANGO_ALLOWED_HOSTS=<votre_domaine> # En cas de problème, vous pouvez mettre * pour autoriser toutes les connexions ou vous référer à la documentation de Django
+DJANGO_CSRF_TRUSTED_ORIGINS=<votre_domaine> # En cas de problème, vous pouvez vous référer à la documentation de Django
+
 
 
 Utilisez docker pour installer les dépendances requises :
