@@ -62,7 +62,9 @@ Enzo a mis en place l'environnement de production et a corrigé quelque bug de l
 
 Alexi a créer et ajouter tous les tests pour l'application. Et il a également écrit le cahier de test.
 
-Kilian à réadapté le dashboard étudiant suite à des changements dans les modèles, il s'est aussi occupé de régler des légers disfonctionnement.
+Kilian à réadapté le dashboard étudiant suite à des changements dans les modèles, il s'est aussi occupé de régler des légers dysfonctionnement.
+
+Nathan s'est occupé d'améliorer l'interface de réponse aux qcm, ainsi que la logique derrière la correction, ainsi que de fixer des bugs sur l'ajout de formulaires dans les formset. Il a aussi ajouté une page avant d'accéder aux qcms, et une redirection vers celle ci, si le qcm n'est pas accesible
 
 == Retour d’expérience du Projet
 
