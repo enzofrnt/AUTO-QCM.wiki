@@ -332,3 +332,291 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Le formulaire doit être rendu à nouveau avec des erreurs et le template "login.html" doit être utilisé.
 | Date: 03-10-2024, Résultat: Réussi
 |===
+
+=== CustomErrorViewsTest
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de la vue de page non trouvée (404)
+| Vérifier que la vue de page non trouvée fonctionne correctement.
+| En utilisant `test_custom_page_not_found_view`, nous tentons d'accéder à une URL inexistante.
+| Le code de réponse doit être 404 et le template utilisé doit être `errors/404.html`.
+| Date: 03-10-2024, Résultat: Réussi
+
+| Test de la vue d'accès refusé (403)
+| Vérifier que la vue d'accès refusé fonctionne correctement pour un utilisateur sans permissions.
+| En utilisant `test_custom_permission_denied_view`, nous tentons d'accéder au tableau de bord de l'enseignant en tant qu'étudiant.
+| Le code de réponse doit être 403 et le template utilisé doit être `errors/403.html`.
+| Date: 03-10-2024, Résultat: Réussi
+|===
+
+=== DeleteMultipleQCMsViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de suppression de plusieurs QCM avec succès
+| Vérifier que plusieurs QCM sont correctement supprimés.
+| En utilisant `test_delete_multiple_qcms_success`, nous sélectionnons plusieurs QCM à supprimer.
+| Les QCM sélectionnés doivent être supprimés, un message de succès doit apparaître, et une redirection vers la liste des QCM doit se produire.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test quand aucun QCM n'est sélectionné pour suppression
+| Vérifier que lorsque aucun QCM n'est sélectionné, les QCM existent toujours.
+| En utilisant `test_delete_multiple_qcms_no_selection`, nous envoyons une requête sans sélection.
+| Aucune suppression ne doit avoir lieu, un message d'avertissement doit apparaître, et une redirection vers la liste des QCM doit se produire.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de suppression partielle des QCM (un seul sélectionné)
+| Vérifier que la suppression partielle d'un QCM fonctionne correctement.
+| En utilisant `test_delete_multiple_qcms_partial_selection`, nous sélectionnons un seul QCM à supprimer.
+| Le QCM sélectionné doit être supprimé, les autres doivent rester, un message de succès doit apparaître, et une redirection vers la liste des QCM doit se produire.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== EnseignantDashboardViewTest
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test que l'enseignant peut accéder à son tableau de bord
+| Vérifier que l'enseignant peut accéder à son tableau de bord.
+| En utilisant `test_enseignant_dashboard_access`, l'enseignant se connecte et accède à son tableau de bord.
+| La réponse doit avoir un statut 200 et utiliser le template approprié, avec les données de contexte attendues.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test qu'un utilisateur non connecté est redirigé vers la page de connexion
+| Vérifier que les utilisateurs non connectés sont redirigés.
+| En utilisant `test_access_without_login`, un utilisateur non connecté essaie d'accéder au tableau de bord.
+| L'utilisateur doit être redirigé vers la page de connexion avec le bon paramètre.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test qu'un utilisateur non enseignant ne peut pas accéder au dashboard enseignant
+| Vérifier que les étudiants ne peuvent pas accéder au tableau de bord enseignant.
+| En utilisant `test_access_for_non_teacher`, un étudiant essaie d'accéder au tableau de bord enseignant.
+| L'accès doit être refusé avec un code d'état 403.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test qu'un enseignant ne peut pas accéder au dashboard d'un autre enseignant
+| Vérifier que les enseignants ne peuvent pas accéder au tableau de bord d'autres enseignants.
+| En utilisant `test_access_for_other_teacher`, un autre enseignant essaie d'accéder au tableau de bord.
+| L'accès doit être refusé avec un code d'état 403.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== EtudiantDashboardViewTest
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test que l'étudiant peut accéder à son tableau de bord
+| Vérifier que l'étudiant peut accéder à son tableau de bord.
+| En utilisant `test_etudiant_dashboard_access`, l'étudiant se connecte et accède à son tableau de bord.
+| La réponse doit avoir un statut 200 et utiliser le template approprié, avec les données de contexte attendues.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test qu'un utilisateur non connecté est redirigé vers la page de connexion
+| Vérifier que les utilisateurs non connectés sont redirigés.
+| En utilisant `test_access_without_login`, un utilisateur non connecté essaie d'accéder au tableau de bord.
+| L'utilisateur doit être redirigé vers la page de connexion avec le bon paramètre.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test que l'utilisateur sans permissions appropriées reçoit une erreur 403
+| Vérifier que les utilisateurs sans permissions appropriées ne peuvent pas accéder au tableau de bord.
+| En utilisant `test_access_for_user_without_proper_permissions`, un utilisateur sans permissions essaie d'accéder au tableau de bord.
+| L'accès doit être refusé avec un code d'état 403.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== ExportViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de l'exportation d'une question au format XML pour un enseignant
+| Vérifier que l'enseignant peut exporter une question au format XML.
+| En utilisant `test_export_question_xml_teacher`, l'enseignant se connecte et accède à l'URL d'exportation de la question.
+| La réponse doit avoir un statut 200, avec le type de contenu XML et un fichier d'attachement au bon format.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de l'exportation d'une question au format XML pour un étudiant
+| Vérifier que l'étudiant ne peut pas exporter une question au format XML.
+| En utilisant `test_export_question_xml_student`, l'étudiant se connecte et tente d'accéder à l'URL d'exportation.
+| L'accès doit être interdit avec un code d'état 403.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de l'exportation d'un QCM au format XML pour un enseignant
+| Vérifier que l'enseignant peut exporter un QCM au format XML.
+| En utilisant `test_export_qcm_xml_teacher`, l'enseignant se connecte et accède à l'URL d'exportation du QCM.
+| La réponse doit avoir un statut 200, avec le type de contenu XML et un fichier d'attachement au bon format.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de l'exportation d'un QCM au format LaTeX pour un enseignant
+| Vérifier que l'enseignant peut exporter un QCM au format LaTeX.
+| En utilisant `test_export_qcm_latex_teacher`, l'enseignant se connecte et accède à l'URL d'exportation du QCM en LaTeX.
+| La réponse doit avoir un statut 200, avec le type de contenu LaTeX et un fichier d'attachement au bon format.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de l'exportation d'un QCM au format LaTeX pour un étudiant
+| Vérifier que l'étudiant ne peut pas exporter un QCM au format LaTeX.
+| En utilisant `test_export_qcm_latex_student`, l'étudiant se connecte et tente d'accéder à l'URL d'exportation.
+| L'accès doit être interdit avec un code d'état 403.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== CustomLoginViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de connexion réussie
+| Vérifier que l'utilisateur peut se connecter avec des identifiants valides et est redirigé vers la page d'accueil.
+| En utilisant `test_login_success`, l'utilisateur se connecte avec des identifiants corrects.
+| L'utilisateur doit être redirigé vers la page d'accueil et authentifié.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de connexion échouée avec des identifiants incorrects
+| Vérifier que la connexion échoue lorsque les identifiants sont incorrects.
+| En utilisant `test_login_invalid_credentials`, l'utilisateur se connecte avec des identifiants incorrects.
+| L'utilisateur doit rester sur la page de connexion et ne pas être authentifié. Un message d'erreur doit être affiché.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de redirection vers la page de changement de mot de passe
+| Vérifier que l'utilisateur est redirigé vers la page de changement de mot de passe s'il doit changer son mot de passe.
+| En utilisant `test_login_redirect_to_password_change`, l'utilisateur se connecte alors qu'il doit changer son mot de passe.
+| L'utilisateur doit être redirigé vers la page de changement de mot de passe et être authentifié.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de déconnexion de l'utilisateur actuel lors de la connexion d'un autre utilisateur
+| Vérifier que l'ancien utilisateur est déconnecté lorsque l'utilisateur tente de se connecter à un autre compte.
+| En utilisant `test_login_when_already_authenticated`, un utilisateur se connecte puis tente de se connecter en tant qu'autre utilisateur.
+| L'ancien utilisateur doit être déconnecté et le nouveau doit être authentifié, avec une redirection vers la page d'accueil.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de gestion des erreurs de validation du formulaire
+| Vérifier que le formulaire gère correctement les erreurs de validation.
+| En utilisant `test_form_invalid`, un formulaire avec des champs vides est soumis.
+| Le formulaire doit être invalide et un message d'erreur doit être affiché, avec un rendu de la page de connexion.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== RepondreQCMViewTest
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès à la vue de réponse d'un QCM
+| Vérifier que l'utilisateur peut accéder à la vue de réponse d'un QCM après s'être connecté.
+| En utilisant `test_repondre_qcm_view_access`, l'utilisateur se connecte puis accède à la vue de réponse du QCM.
+| La réponse doit retourner un statut 200, et le template "qcm/qcm_answer.html" doit être utilisé.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de soumission des réponses pour un QCM
+| Vérifier que l'utilisateur peut soumettre des réponses pour un QCM.
+| En utilisant `test_submit_reponses`, l'utilisateur se connecte et soumet sa réponse.
+| La soumission doit être réussie, et les réponses doivent être correctement associées à la réponse QCM et à la réponse question.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'accès sans connexion
+| Vérifier que les utilisateurs non connectés sont redirigés vers la page de connexion.
+| En utilisant `test_access_without_login`, l'utilisateur tente d'accéder à la vue sans être connecté.
+| L'utilisateur doit être redirigé vers la page de connexion.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== CorrigerQCMViewTest
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès à la vue de correction d'un QCM
+| Vérifier que l'utilisateur peut accéder à la vue de correction d'un QCM après s'être connecté.
+| En utilisant `test_corriger_qcm_view_access`, l'utilisateur se connecte puis accède à la vue de correction du QCM.
+| La réponse doit retourner un statut 200 et contenir les données nécessaires dans le contexte.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'accès sans connexion
+| Vérifier que les utilisateurs non connectés sont redirigés vers la page de connexion.
+| En utilisant `test_access_without_login`, l'utilisateur tente d'accéder à la vue sans être connecté.
+| L'utilisateur doit être redirigé vers la page de connexion.
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== CreateOrEditQcmViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès à la vue de création d'un QCM pour un enseignant
+| Vérifier que l'utilisateur enseignant peut accéder à la vue de création d'un QCM.
+| En utilisant `test_create_qcm_view_access_for_teacher`, l'utilisateur enseignant se connecte puis accède à la vue.
+| La réponse doit retourner un statut 200 et utiliser le template approprié.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test que les étudiants ne peuvent pas accéder à la vue de création de QCM
+| Vérifier que l'utilisateur étudiant ne peut pas accéder à la vue de création d'un QCM.
+| En utilisant `test_create_qcm_view_access_for_student`, l'utilisateur étudiant se connecte puis tente d'accéder à la vue.
+| La réponse doit retourner un statut 403 (interdit).
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'accès à la vue d'édition d'un QCM pour un enseignant
+| Vérifier que l'utilisateur enseignant peut accéder à la vue d'édition d'un QCM.
+| En utilisant `test_edit_qcm_view_access_for_teacher`, l'utilisateur enseignant se connecte puis accède à la vue d'édition.
+| La réponse doit retourner un statut 200 et utiliser le template approprié, contenant le titre du QCM.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test que les étudiants ne peuvent pas accéder à la vue d'édition de QCM
+| Vérifier que l'utilisateur étudiant ne peut pas accéder à la vue d'édition d'un QCM.
+| En utilisant `test_edit_qcm_view_access_for_student`, l'utilisateur étudiant se connecte puis tente d'accéder à la vue d'édition.
+| La réponse doit retourner un statut 403 (interdit).
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test de création d'un QCM avec des données valides
+| Vérifier que la création d'un QCM avec des données valides fonctionne.
+| En utilisant `test_create_qcm_post_valid_data`, l'utilisateur enseignant soumet un formulaire de création de QCM valide.
+| La réponse doit retourner un statut 302 (redirection).
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== DeleteQCMViewTest
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test qu'un enseignant authentifié peut supprimer un QCM
+| Vérifier que l'utilisateur enseignant peut supprimer un QCM avec succès.
+| En utilisant `test_delete_qcm_authenticated`, l'utilisateur enseignant se connecte puis soumet une demande de suppression.
+| Le QCM doit être supprimé de la base de données, et une redirection vers la liste des QCM doit avoir lieu.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test qu'un utilisateur non authentifié est redirigé vers la page de connexion
+| Vérifier que l'utilisateur non connecté est redirigé vers la page de connexion lors de la suppression d'un QCM.
+| En utilisant `test_delete_qcm_unauthenticated`, une demande de suppression est envoyée sans connexion.
+| La réponse doit rediriger vers la page de connexion, en incluant l'URL de redirection.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test la suppression d'un QCM inexistant (404)
+| Vérifier la réponse correcte lors de la tentative de suppression d'un QCM avec un ID inexistant.
+| En utilisant `test_delete_qcm_not_found`, une demande de suppression est envoyée pour un ID invalide après connexion.
+| La réponse doit renvoyer un statut 404 (page non trouvée).
+| Date: 04-10-2024, Résultat: Réussi
+|===
+
+=== QcmListViewTests
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test d'accès à la vue QCM pour un enseignant
+| Vérifier que l'enseignant peut accéder à la liste des QCM.
+| En utilisant `test_qcm_list_view_access_for_teacher`, l'utilisateur enseignant se connecte et accède à la vue.
+| Le statut HTTP doit être 200, le template utilisé doit être `qcm/qcm_list.html`, et les titres des QCM doivent être présents dans la réponse.
+| Date: 04-10-2024, Résultat: Réussi
+
+| Test d'accès à la vue QCM pour un étudiant
+| Vérifier que l'étudiant ne peut pas accéder à la vue de liste des QCM.
+| En utilisant `test_qcm_list_view_access_for_student`, l'utilisateur étudiant se connecte et tente d'accéder à la vue.
+| Le statut HTTP doit être 403, indiquant un accès interdit.
+| Date: 04-10-2024, Résultat: Réussi
+|===
