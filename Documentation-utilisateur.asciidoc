@@ -56,7 +56,7 @@ OPEN_AI_TOKEN=<votre_clef>
 
 DJANGO_ALLOWED_HOSTS=<votre_domaine> # En cas de problème, vous pouvez mettre * pour autoriser toutes les connexions ou vous référer à la documentation de Django
 DJANGO_CSRF_TRUSTED_ORIGINS=<votre_domaine> # En cas de problème, vous pouvez vous référer à la documentation de Django
-
+----
 
 
 Utilisez docker pour installer les dépendances requises :
