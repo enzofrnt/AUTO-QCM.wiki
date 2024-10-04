@@ -12,6 +12,7 @@ Sur cette page, vous retrouverez toute la gestion de projet de notre projet de S
 * https://github.com/users/enzofrnt/projects/4[Sprint 1]
 * https://github.com/users/enzofrnt/projects/6[Sprint 2]
 * https://github.com/users/enzofrnt/projects/7[Sprint 3]
+* https://github.com/users/enzofrnt/projects/8[Sprint 4]
 
 == Retour d’expérience du Sprint 1
 
@@ -54,6 +55,10 @@ Kilian à peaufiné le dashboard étudiant, il affiche maintenant une courbe de 
 Alexi a améliorer le tableau de bord enseignant avec le travail de Nathan sur les plages. Il a également crée des pages d'erreur personnalisé tel que la page 404 ou 500. Il a également corrigé différents bugs sur l'application lié aux accès aux pages selon le rôle de l'utilisateur et aussi lié aux changements sur les groupes.
 
 Lois a améliorer la disposition de la page List-QCM et de la page de création de QCM pour faciliter la prise en main du logiciel, il a également ajouté un système de sélection et de suppression multiple.
+
+== Retour d’expérience du Sprint 4
+
+Alexi a créer et ajouter tous les tests pour l'application. Et il a également écrit le cahier de test.
 
 == Retour d’expérience du Projet
 
