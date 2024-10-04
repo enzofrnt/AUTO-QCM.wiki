@@ -48,3 +48,231 @@ Des tests Django ont été mis en place et sont exécutables en mode dev.
 | Le contenu LaTeX doit inclure la structure de document et les réponses correctes et incorrectes.
 | Date: 02-10-2024, Résultat: Réussi
 |===
+
+=== Plage
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de la création d'une plage valide
+| Vérifier que la création d'une plage avec des dates valides fonctionne correctement.
+| En utilisant la méthode `test_create_plage_valid`, nous créons une plage et vérifions ses attributs.
+| La plage doit être une instance de `Plage` et les attributs doivent correspondre aux valeurs assignées.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la validation des dates invalides
+| S'assurer que la validation échoue lorsque la date de début n'est pas antérieure à la date de fin.
+| En utilisant la méthode `test_create_plage_invalid_dates`, nous tentons de créer une plage avec des dates inversées.
+| Une `ValidationError` doit être levée avec le message approprié.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la méthode __str__
+| Vérifier que la méthode `__str__` retourne la représentation correcte d'une plage.
+| En utilisant la méthode `test_str_method`, nous créons une plage et vérifions la sortie de la méthode `__str__`.
+| La représentation de la plage doit être au format attendu, incluant les noms des groupes et les dates.
+| Date: 02-10-2024, Résultat: Réussi
+|===
+
+=== Question
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de la création d'une question
+| Vérifier que la création d'une question fonctionne correctement et que les attributs sont définis comme attendu.
+| En utilisant la méthode `test_question_creation`, nous créons une question et vérifions ses attributs.
+| La question doit être une instance de `Question` et ses attributs doivent correspondre aux valeurs assignées.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la récupération des réponses correctes
+| S'assurer que la méthode `get_correct_answers` retourne uniquement les réponses correctes.
+| En utilisant la méthode `test_get_correct_answers`, nous appelons la méthode et vérifions la liste des réponses.
+| La méthode doit retourner uniquement la réponse correcte.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test du nombre de réponses correctes
+| Vérifier que la propriété `number_of_correct_answers` retourne le bon nombre de réponses correctes.
+| En utilisant la méthode `test_number_of_correct_answers`, nous accédons à la propriété et vérifions sa valeur.
+| La propriété doit retourner 1, car il y a une réponse correcte.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la conversion en XML
+| Vérifier que la conversion d'une question en XML fonctionne correctement.
+| En utilisant la méthode `test_convert_to_xml`, nous appelons `convertToXml()` et vérifions le contenu du XML.
+| Le XML généré doit contenir les éléments attendus pour une question.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la conversion en XML pour téléchargement
+| Vérifier que la conversion d'une question en XML pour le téléchargement fonctionne correctement.
+| En utilisant la méthode `test_convert_to_xml_single`, nous appelons `convertToXmlSingle()` et vérifions le contenu du XML.
+| Le XML généré doit contenir les éléments attendus pour une question multichoice.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la méthode __str__
+| Vérifier que la méthode `__str__` retourne la représentation correcte d'une question.
+| En utilisant la méthode `test_str_method`, nous créons une question et vérifions la sortie de la méthode `__str__`.
+| La représentation de la question doit être le texte de la question.
+| Date: 02-10-2024, Résultat: Réussi
+|===
+
+=== Réponse
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de la représentation en chaîne
+| Vérifier que la méthode `__str__` retourne la chaîne correcte pour une réponse.
+| En utilisant la méthode `test_str_representation`, nous comparons la sortie de la méthode `__str__` avec le texte de la réponse.
+| La représentation de la réponse doit correspondre au texte de la réponse (correcte ou incorrecte).
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la conversion en XML pour une réponse correcte
+| Vérifier que la conversion en XML d'une réponse correcte fonctionne correctement.
+| En utilisant la méthode `test_convertToXml_correct_answer`, nous comparons la sortie de `convertToXml()` avec le XML attendu.
+| Le XML généré doit indiquer que la réponse est correcte (fraction de 100.0).
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la conversion en XML pour une réponse incorrecte
+| Vérifier que la conversion en XML d'une réponse incorrecte fonctionne correctement.
+| En utilisant la méthode `test_convertToXml_incorrect_answer`, nous comparons la sortie de `convertToXml()` avec le XML attendu.
+| Le XML généré doit indiquer que la réponse est incorrecte (fraction de 0).
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la conversion en XML avec plusieurs réponses correctes
+| Vérifier que la conversion en XML fonctionne correctement lorsque plusieurs réponses correctes sont possibles.
+| En utilisant la méthode `test_convertToXml_multiple_correct_answers`, nous ajoutons une réponse correcte et vérifions le XML de la réponse originale.
+| Le XML généré doit indiquer une fraction correcte basée sur le nombre total de réponses correctes.
+| Date: 02-10-2024, Résultat: Réussi
+|===
+
+=== ReponseQCM
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de la création d'une instance de ReponseQCM
+| Vérifier que l'instance de `ReponseQCM` est correctement créée.
+| En utilisant la méthode `test_reponse_qcm_creation`, nous vérifions que les attributs de l'instance sont corrects.
+| L'instance doit être une instance de `ReponseQCM`, et les utilisateurs et QCM doivent correspondre aux valeurs attendues.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test du calcul du score pour les réponses du QCM
+| Vérifier que le score est calculé correctement pour les réponses fournies au QCM.
+| En utilisant la méthode `test_score_calculation`, nous comparons le score calculé avec le score attendu.
+| Le score doit être égal à la somme des notes des questions correctes.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test du calcul du score maximum pour le QCM
+| Vérifier que le score maximum est calculé correctement pour le QCM.
+| En utilisant la méthode `test_score_max_calculation`, nous vérifions que le score maximum correspond à la somme des notes de toutes les questions.
+| Le score maximum doit correspondre à la somme des notes des questions du QCM.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la représentation en chaîne de l'instance ReponseQCM
+| Vérifier que la méthode `__str__` retourne la chaîne correcte.
+| En utilisant la méthode `test_string_representation`, nous comparons la sortie de la méthode `__str__` avec le format attendu.
+| La représentation en chaîne doit inclure le nom de l'utilisateur et le titre du QCM.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la durée de réponse
+| Vérifier que la durée de réponse est calculée correctement.
+| En utilisant la méthode `test_duree_test`, nous comparons la durée calculée avec la durée attendue.
+| La durée doit être égale à la différence entre `date_fin_reponse` et `date_debut`.
+| Date: 02-10-2024, Résultat: Réussi
+|===
+
+=== ReponseQuestion
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de la représentation en chaîne de l'instance ReponseQuestion
+| Vérifier que la méthode `__str__` retourne la chaîne correcte.
+| En utilisant la méthode `test_str_representation`, nous comparons la sortie de la méthode `__str__` avec le format attendu.
+| La représentation doit inclure le nom de l'utilisateur, le nom de la question, et la date, ainsi que les réponses associées.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test du calcul du score
+| Vérifier que le score est calculé correctement pour les réponses fournies à la question.
+| En utilisant la méthode `test_score_calculation`, nous vérifions que le score correspond à celui attendu après avoir évalué les réponses.
+| Le score doit être 0 car il y a une réponse correcte et une incorrecte.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test du score avec seulement une réponse incorrecte
+| Vérifier que le score reste à zéro lorsque toutes les réponses sont incorrectes.
+| En utilisant la méthode `test_score_with_only_incorrect_answer`, nous supprimons la réponse correcte et vérifions le score.
+| Le score doit être égal à 0.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test du score avec seulement une réponse correcte
+| Vérifier que le score est maximum lorsque seule la réponse correcte est fournie.
+| En utilisant la méthode `test_score_with_only_correct_answer`, nous supprimons la réponse incorrecte et vérifions le score.
+| Le score doit être égal à la note de la question.
+| Date: 02-10-2024, Résultat: Réussi
+|===
+
+=== Tag
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test de la création d'un tag
+| Vérifier que la création d'un tag valide fonctionne comme prévu.
+| En utilisant la méthode `test_tag_creation`, nous créons un tag valide et vérifions ses attributs.
+| Le tag doit être une instance de Tag et avoir le nom et la couleur corrects.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la méthode __str__
+| Vérifier que la méthode `__str__` retourne le nom du tag.
+| En utilisant la méthode `test_str_method`, nous comparons la sortie de la méthode `__str__` avec le nom attendu.
+| La sortie doit être "Tag Test".
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la couleur par défaut
+| Vérifier que la couleur par défaut est bien assignée lorsqu'aucune couleur n'est fournie.
+| En utilisant la méthode `test_color_default`, nous créons un tag sans spécifier de couleur.
+| La couleur par défaut doit être "#FFFFFF".
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test d'un format de couleur hexadécimale invalide
+| Vérifier que la validation échoue pour un format de couleur invalide.
+| En utilisant la méthode `test_invalid_color_format`, nous tentons de créer un tag avec une couleur non valide.
+| Une exception ValidationError doit être levée lors de la validation.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test d'un format de couleur hexadécimale trop long
+| Vérifier que la validation échoue pour une couleur hexadécimale trop longue.
+| En utilisant la méthode `test_too_long_color`, nous tentons de créer un tag avec une couleur incorrecte.
+| Une exception ValidationError doit être levée lors de la validation.
+| Date: 02-10-2024, Résultat: Réussi
+|===
+
+=== Utilisateur
+
+|===
+| **Test** | **Objectif du test** | **Méthode** | **L'attendu** | **Le résultat avec date**
+
+| Test si l'utilisateur est un enseignant
+| Vérifier que la propriété `is_tutor` fonctionne comme prévu.
+| En utilisant la méthode `test_is_tutor`, nous vérifions l'état de l'utilisateur par défaut, puis après l'ajout au groupe "Enseignant".
+| Par défaut, `is_tutor` doit être False, après ajout au groupe, il doit être True.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la propriété promotion
+| Vérifier que la propriété `promotion` renvoie le bon groupe de promotion.
+| En utilisant la méthode `test_promotion`, nous vérifions l'état de l'utilisateur par défaut et après ajout au groupe "BUT1".
+| Par défaut, la promotion doit être "Erreur", après ajout au groupe, elle doit être "BUT1".
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la propriété groupe
+| Vérifier que la propriété `groupe` renvoie le bon groupe de niveau.
+| En utilisant la méthode `test_groupe`, nous vérifions l'état de l'utilisateur par défaut et après ajout à différents groupes.
+| Par défaut, le groupe doit être "Erreur", après ajout au groupe "3A", il doit être "3A", etc.
+| Date: 02-10-2024, Résultat: Réussi
+
+| Test de la méthode __str__
+| Vérifier que la méthode `__str__` retourne le bon format.
+| En utilisant la méthode `test_str_method`, nous vérifions l'état de l'utilisateur par défaut et après ajout au groupe "Enseignant".
+| Par défaut, cela doit retourner "testuser - False", après ajout, cela doit retourner "testuser - True".
+| Date: 02-10-2024, Résultat: Réussi
+|===
