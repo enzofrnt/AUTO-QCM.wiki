@@ -139,3 +139,4 @@ image::https://github.com/user-attachments/assets/bddd9a3a-52c1-4810-bd3e-86d680
 image::https://github.com/user-attachments/assets/14b32311-1b83-45c4-b853-14820e41b80c[tableau de bord - étudiant, width=600, align="center"]
 ////
 
+[Doc utilisateur.pdf (Pas à jour)](https://github.com/user-attachments/files/17268986/Doc.utilisateur.pdf)
