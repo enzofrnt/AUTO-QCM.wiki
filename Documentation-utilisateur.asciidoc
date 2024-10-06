@@ -122,9 +122,10 @@ L'Admin :
 * **Consulter les corrections** : Consultez les corrections des QCM que vous avez effectués.
 
 === Interface utilisateur
+DOC UTILISATEUR PAS FAITE.
 
+////
 ==== Connexion
-
 image::https://github.com/user-attachments/assets/241b565c-ca32-4e3c-a170-e84cfa7e12d3[écran d'accueil - enseignant, width=600, align="center"]
 image::https://github.com/user-attachments/assets/2472ed1b-9cac-4154-b706-a4dc4183504f[écran d'accueil - étudiant, width=600, align="center"]
 image::https://github.com/user-attachments/assets/ed19b089-2358-4c3c-8ae7-a66fb1bb546b[écran de connexion, width=600, align="center"]
@@ -136,5 +137,5 @@ image::https://github.com/user-attachments/assets/3fa25235-89e5-4c03-9169-c8ac60
 image::https://github.com/user-attachments/assets/7f18f0e3-d59a-4eb5-bf0c-849aba2b1e26[support et docummentation, width=600, align="center"]
 image::https://github.com/user-attachments/assets/bddd9a3a-52c1-4810-bd3e-86d680a69227[tableau de bord - enseignant, width=600, align="center"]
 image::https://github.com/user-attachments/assets/14b32311-1b83-45c4-b853-14820e41b80c[tableau de bord - étudiant, width=600, align="center"]
-
+////
 
