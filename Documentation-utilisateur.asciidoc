@@ -124,14 +124,17 @@ L'Admin :
 === Interface utilisateur
 
 ==== Connexion
-![écran d'accueil - enseignant](https://github.com/user-attachments/assets/241b565c-ca32-4e3c-a170-e84cfa7e12d3)
-![écran d'accueil - étudiant](https://github.com/user-attachments/assets/2472ed1b-9cac-4154-b706-a4dc4183504f)
-![écran de connexion](https://github.com/user-attachments/assets/ed19b089-2358-4c3c-8ae7-a66fb1bb546b)
-![exemple de connexion - enseignant](https://github.com/user-attachments/assets/552d71ff-2247-4bfc-88fc-4e4504472b41)
-![exemple de connexion - étudiant](https://github.com/user-attachments/assets/2dc53644-50e3-4528-af97-bbedb29b1f15)
-![générer un qcm - enseignant](https://github.com/user-attachments/assets/4361cf02-1156-4401-93cb-4ddf818d3875)
-![liste des qcm - enseignant](https://github.com/user-attachments/assets/0c2291ea-ea02-407c-97ca-95647c712f36)
-![liste des questions - enseignant](https://github.com/user-attachments/assets/3fa25235-89e5-4c03-9169-c8ac608a8f85)
-![support et docummentation](https://github.com/user-attachments/assets/7f18f0e3-d59a-4eb5-bf0c-849aba2b1e26)
-![tableau de bord - enseignant](https://github.com/user-attachments/assets/bddd9a3a-52c1-4810-bd3e-86d680a69227)
-![tableau de bord - étudiant](https://github.com/user-attachments/assets/14b32311-1b83-45c4-b853-14820e41b80c)
+
+image::https://github.com/user-attachments/assets/241b565c-ca32-4e3c-a170-e84cfa7e12d3[écran d'accueil - enseignant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/2472ed1b-9cac-4154-b706-a4dc4183504f[écran d'accueil - étudiant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/ed19b089-2358-4c3c-8ae7-a66fb1bb546b[écran de connexion, width=600, align="center"]
+image::https://github.com/user-attachments/assets/552d71ff-2247-4bfc-88fc-4e4504472b41[exemple de connexion - enseignant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/2dc53644-50e3-4528-af97-bbedb29b1f15[exemple de connexion - étudiant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/4361cf02-1156-4401-93cb-4ddf818d3875[générer un qcm - enseignant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/0c2291ea-ea02-407c-97ca-95647c712f36[liste des qcm - enseignant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/3fa25235-89e5-4c03-9169-c8ac608a8f85[liste des questions - enseignant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/7f18f0e3-d59a-4eb5-bf0c-849aba2b1e26[support et docummentation, width=600, align="center"]
+image::https://github.com/user-attachments/assets/bddd9a3a-52c1-4810-bd3e-86d680a69227[tableau de bord - enseignant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/14b32311-1b83-45c4-b853-14820e41b80c[tableau de bord - étudiant, width=600, align="center"]
+
+
