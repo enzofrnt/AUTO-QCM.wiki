@@ -118,12 +118,7 @@ L'Admin :
 * **Consulter le tableau de bord (version enseignant)** : Vous pouvez accéder aux QCM que vous avez créés, à vos questions, un calendrier pour voir vos QCM.
 * **Consulter le tableau de bord (version étudiant)** : Vous pouvez accéder à vos notes, vos QCM effectués et à diverses statistiques.
 * **Consulter le tableau de bord d'un étudiant** (uniquement enseignants) : À l'aide d'une fonction de recherche, vous pouvez consulter le tableau de bord d'un étudiant.
+* **Répondre à un QCM** (uniquement étudiants) : Répondez aux QCM créés par les enseignants.
+* **Consulter les corrections** : Consultez les corrections des QCM que vous avez effectués.
 
-=== Interface Utilisateur
-
-L'application dispose d'une interface graphique simple. Voici les principales sections :
-
-* **Écran d'accueil** : Accédez aux fonctionnalités principales et naviguez dans l'application.
-* **Création de Questionnaire** : Entrez les détails du questionnaire, ajoutez des questions, et définissez les options de réponse.
-* **Évaluation** : Importez les réponses des utilisateurs, et générez des rapports détaillés.
-* **Paramètres** : Configurez les paramètres de l'application selon vos besoins.
+=== Interface utilisateur
