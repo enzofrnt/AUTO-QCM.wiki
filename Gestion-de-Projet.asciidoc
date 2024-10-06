@@ -68,6 +68,8 @@ Nathan s'est occupé d'améliorer l'interface de réponse aux qcm, ainsi que la 
 
 Loïs s'est occupé d'améliorer l'aspect du logiciel tel que le thème sombre, ainsi que simplifier l'interface de création de QCM en le decoupant en plusieurs étape (encore en cours de développement).
 
+Anthony s'est occupé avec Loïs sur l'amélioration du thème sombre, ainsi que de continuer la documentation utilisateur. 
+
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
