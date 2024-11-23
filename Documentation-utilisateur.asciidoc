@@ -124,19 +124,128 @@ L'Admin :
 === Interface utilisateur
 DOC UTILISATEUR PAS FAITE.
 
-////
-==== Connexion
-image::https://github.com/user-attachments/assets/241b565c-ca32-4e3c-a170-e84cfa7e12d3[écran d'accueil - enseignant, width=600, align="center"]
-image::https://github.com/user-attachments/assets/2472ed1b-9cac-4154-b706-a4dc4183504f[écran d'accueil - étudiant, width=600, align="center"]
-image::https://github.com/user-attachments/assets/ed19b089-2358-4c3c-8ae7-a66fb1bb546b[écran de connexion, width=600, align="center"]
-image::https://github.com/user-attachments/assets/552d71ff-2247-4bfc-88fc-4e4504472b41[exemple de connexion - enseignant, width=600, align="center"]
-image::https://github.com/user-attachments/assets/2dc53644-50e3-4528-af97-bbedb29b1f15[exemple de connexion - étudiant, width=600, align="center"]
-image::https://github.com/user-attachments/assets/4361cf02-1156-4401-93cb-4ddf818d3875[générer un qcm - enseignant, width=600, align="center"]
-image::https://github.com/user-attachments/assets/0c2291ea-ea02-407c-97ca-95647c712f36[liste des qcm - enseignant, width=600, align="center"]
-image::https://github.com/user-attachments/assets/3fa25235-89e5-4c03-9169-c8ac608a8f85[liste des questions - enseignant, width=600, align="center"]
-image::https://github.com/user-attachments/assets/7f18f0e3-d59a-4eb5-bf0c-849aba2b1e26[support et docummentation, width=600, align="center"]
-image::https://github.com/user-attachments/assets/bddd9a3a-52c1-4810-bd3e-86d680a69227[tableau de bord - enseignant, width=600, align="center"]
-image::https://github.com/user-attachments/assets/14b32311-1b83-45c4-b853-14820e41b80c[tableau de bord - étudiant, width=600, align="center"]
-////
+
+=== Connexion 
+
+Une fois que l'utilisateur aura accédé à la page web, il devra saisir ses identifiants. L'accès au contenu variera en fonction de son statut, qu'il soit enseignant ou étudiant.
+
+
+![image1](https://github.com/user-attachments/assets/9c0aa1ac-9561-4902-b56e-bf1e600d7521)
+
++++<u>+++Iconographie 1 : Écran de connexion d’+++</u>++++++<u>+++_Auto-QCM _+++</u>+++
+
+Ensuite il devra entrer son nom d’utilisateur et son mot de passe qu’il lui a été communiqué. 
+
+![image2](https://github.com/user-attachments/assets/d9a798cf-fb7c-44c5-8ffd-3be61dbce88e)
+
++++<u>+++Iconographie 2 : Exemple de nom d’utilisateur et un mot de passe pour un étudiant+++</u>+++
+
+![image3](https://github.com/user-attachments/assets/f60792a0-8ad4-44fa-9017-8a47d6da1e7e)
+
++++<u>+++Iconographie 3 : Exemple de nom d’utilisateur et un mot de passe pour un enseignant+++</u>+++
+
+
+=== Vue de l’étudiant
+
+Voici la page d'accueil. Lorsqu'un étudiant se connecte, il peut accéder directement à son tableau de bord, soit depuis l'écran d'accueil, soit via la barre de navigation située à gauche.
+
+![image4](https://github.com/user-attachments/assets/7271aace-cfb5-4856-8146-37efc0e40c9e)
+
++++<u>+++Iconographie 4 : Page d’accueil pour un étudiant+++</u>+++
+
+
+Il peut accéder à son tableau de bord, où il trouve ses réponses aux QCM, sa progression, ainsi que les prochains QCM affichés sur un calendrier.
+
+![image5](https://github.com/user-attachments/assets/19780c6d-6568-4b2c-a844-376fc258f224)
+
++++<u>+++Iconographie 5 : Tableau de bord d’un étudiant+++</u>+++
+
+Il peut voir les réponses à un QCM et sa note, en cliquant sur le QCM en question.
+
+![image6](https://github.com/user-attachments/assets/cae7d29b-9c7d-49e7-867c-f211817a9341)
+
++++<u>+++Iconographie 6 : Correction QCM+++</u>+++
+
+=== Vue de l’enseignant 
+
+Comme l’étudiant, l’enseignant dispose d'une page d'accueil lui permettant d'accéder à son tableau de bord. Cependant, en plus des fonctionnalités accessibles aux étudiants, l'enseignant peut également créer ou consulter des questions, ainsi que générer un QCM. Sur la barre latéral à gauche, l’enseignant peut avoir accès à la liste des question, générer un QCM, à la liste des QCM, à son tableau de bord et au support et la documentation.
+
+![image7](https://github.com/user-attachments/assets/0289e10b-46e6-4560-8c23-4c29d3069b78)
+
++++<u>+++Iconographie 7 : Accueil pour un enseignant+++</u>+++
+
+Dans la liste des questions, l’enseignant peut retrouver ses questions existantes, il peut les rechercher par nom dans la barre de recherche ou filtrer par tag.   
+
+![image8](https://github.com/user-attachments/assets/361751d1-8dd8-4e66-85a8-2c23040e4287)
+
++++<u>+++Iconographie 8 : Liste des questions+++</u>+++
+
+
+L’enseignant peut créer une question avec le bouton “Créer une nouvelle question”. Il peut créer une question avec un nom, un contenu qui peut-être fait sous format de texte ou de LaTeX avec une preview, lui assigné une note (elle est à 1 par défaut), lui assigné un tag ou créer déjà existant ou créer un nouveau tag et lui assigné et enfin lui donner ses réponses possible avec une ou plusieurs réponses correcte. Attention pour le LaTeX, il faut mettre les formules mathématiques uniquement entre une \$ au début et à la fin \$, comme dans l’exemple plus bas, la balise \$ ne prend pas en compte les balises LaTeX comme \begin{document} par exemple, par contre il prend en compte le texte classique, il est donc conseillé de mettre uniquement les formules mathématiques pour plus de lisibilité. 
+
+![image9](https://github.com/user-attachments/assets/b17466ad-7ab7-4277-b8fc-d27ef4bda10e)
+
++++<u>+++Iconographie 9 : Créer une nouvelle question+++</u>++++++<u>+++__ __+++</u>+++
+
+![image10](https://github.com/user-attachments/assets/8a209694-ec49-434c-ad7c-c93529ef33a4)
+
++++<u>+++Iconographie 10 : Exemple de preview LaTeX+++</u>++++++<u>+++__ __+++</u>+++
+
+L'enseignant peut également générer un QCM en accédant à la page dédiée depuis la barre de navigation. Il a la possibilité de créer un QCM à partir de questions existantes ou d'en créer de nouvelles, et peut y associer un tag. Il peut aussi demander à l'intelligence artificielle de générer un QCM à partir d'un PDF, tel qu'un cours ou une documentation. L'enseignant devra définir un titre et une description pour le QCM, puis spécifier une plage horaire durant laquelle les étudiants pourront le réaliser. De plus, il est possible d'associer le QCM à une promotion et à un groupe précis.
+ 
+![image11](https://github.com/user-attachments/assets/237abfef-5689-4256-88eb-57374c0b1b99)
+
++++<u>+++Iconographie 11 : Générer un QCM+++</u>+++ +
+
+L’enseignant à aussi accès à la liste des QCM qui existent déjà. Il peut créer un QCM avec le bouton adéquat, modifier un QCM avec le bouton jaune ou supprimer un ou plusieurs QCMs en les selectionant. Il peut aussi les visualiser, mais aussi les exporter sous le format XML pour Moodle/Webetud ou sous format LaTeX pour AMC (Auto Multiple Choice). 
+
+![image12](https://github.com/user-attachments/assets/ceab9d7e-d5fe-41b4-aadf-3095cd86f868)
+
++++<u>+++Iconographie 12 : Liste des QCMs+++</u>++++++<u>+++__ __+++</u>+++
+
+![image13](https://github.com/user-attachments/assets/7dccec15-9c61-4f3b-ba65-c5c2b4425da8)
+
++++<u>+++Iconographie 13 : Modifier un QCM+++</u>+++
+
+Tout comme l'étudiant, l'enseignant dispose de son propre tableau de bord. Depuis celui-ci, il peut gérer les QCM par nom ou prénom d’étudiant, ou par QCM spécifique, et visualiser les QCM associés à une promotion ou à un groupe via un calendrier. Il a également accès aux statistiques de ses QCM.
+
+![image14](https://github.com/user-attachments/assets/baa766b4-cf31-41bc-bdd3-f474a197a75b)
+
++++<u>+++Iconographie 14 : tableau de bord d’un enseignant+++</u>+++
+
+![image15](https://github.com/user-attachments/assets/5ceab799-954c-4643-8c45-620a93d06d17)
+
++++<u>+++Iconographie 15 : Exemple d’une vue d’un enseignant sur un étudiant+++</u>+++
+
+
+
+
+
+
+=== Support et documentation
+
+Que ce soit pour l'étudiant ou l'enseignant, ils ont accès au même support et à la même documentation en cas de besoin.
+
+![image16](https://github.com/user-attachments/assets/89dc318d-1d43-43a9-984b-1470a237c0b0)
+
++++<u>+++Iconographie 16 : Support et documentation+++</u>+++
+
+=== Mode sombre
+
+L’enseignant et l’étudiant peuvent mettre le site en mode sombre : 
+
+![image17](https://github.com/user-attachments/assets/dcbd09a0-3a32-45b6-850f-64fe8cc6e14b)
+
++++<u>+++Iconographie 17 : Support et documentation en mode sombre (exemple)+++</u>+++
+
+=== Profil
+
+Les utilisateurs peuvent se deconnecté ou changer de mot passe, sur leur profil en haut à droite du site : 
+ 
+![image18](https://github.com/user-attachments/assets/edc3202d-075e-494f-b50e-451f277391e7)
+
++++<u>+++Iconographie 18 : Exemple d’un profil+++</u>+++
+
+
 
 [Doc utilisateur.pdf (Pas à jour)](https://github.com/user-attachments/files/17268986/Doc.utilisateur.pdf)
