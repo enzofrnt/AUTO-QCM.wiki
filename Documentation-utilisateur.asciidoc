@@ -127,17 +127,17 @@ L'Admin :
 
 Une fois que l'utilisateur aura accédé à la page web, il devra saisir ses identifiants. L'accès au contenu variera en fonction de son statut, qu'il soit enseignant ou étudiant.
 
-image::https://github.com/user-attachments/assets/9c0aa1ac-9561-4902-b56e-bf1e600d7521[écran de connexion, width=600, align="center"]
+image::https://github.com/user-attachments/assets/9c0aa1ac-9561-4902-b56e-bf1e600d7521[écran de connexion, width=400, align="center"]
 
 +++<u>+++Iconographie 1 : Écran de connexion d’+++</u>++++++<u>+++_Auto-QCM _+++</u>+++
 
 Ensuite il devra entrer son nom d’utilisateur et son mot de passe qu’il lui a été communiqué. 
 
-image::https://github.com/user-attachments/assets/d9a798cf-fb7c-44c5-8ffd-3be61dbce88e[écran de connexion - étudiant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/d9a798cf-fb7c-44c5-8ffd-3be61dbce88e[écran de connexion - étudiant, width=400, align="center"]
 
 +++<u>+++Iconographie 2 : Exemple de nom d’utilisateur et un mot de passe pour un étudiant+++</u>+++
 
-image::https://github.com/user-attachments/assets/f60792a0-8ad4-44fa-9017-8a47d6da1e7e[écran de connexion - enseignant, width=600, align="center"]
+image::https://github.com/user-attachments/assets/f60792a0-8ad4-44fa-9017-8a47d6da1e7e[écran de connexion - enseignant, width=400, align="center"]
 
 +++<u>+++Iconographie 3 : Exemple de nom d’utilisateur et un mot de passe pour un enseignant+++</u>+++
 
