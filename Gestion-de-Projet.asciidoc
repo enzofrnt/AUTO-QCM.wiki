@@ -75,6 +75,8 @@ Anthony s'est occupé avec Loïs sur l'amélioration du thème sombre, ainsi que
 
 Nathan s'est occupé de faire les interviews avec des professeurs pour recueillir des besoins supplémentaires, et en suite en a implémenté quelques unes des fonctionnalités souhaitées comme l'import de questions, la duplication de questions et de renommer des champs de modèle qui n'était pas explicite.
 
+Anthony s'est occupé de terminer la documentation utilisateur et commencer à corriger avec l'inclusion du LaTeX dans la création de question. 
+
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
