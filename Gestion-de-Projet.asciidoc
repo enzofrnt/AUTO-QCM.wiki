@@ -13,6 +13,7 @@ Sur cette page, vous retrouverez toute la gestion de projet de notre projet de S
 * https://github.com/users/enzofrnt/projects/6[Sprint 2]
 * https://github.com/users/enzofrnt/projects/7[Sprint 3]
 * https://github.com/users/enzofrnt/projects/8[Sprint 4]
+* https://github.com/users/enzofrnt/projects/9[Sprint 5]
 
 == Retour d’expérience du Sprint 1
 
@@ -69,6 +70,10 @@ Nathan s'est occupé d'améliorer l'interface de réponse aux qcm, ainsi que la 
 Loïs s'est occupé d'améliorer l'aspect du logiciel tel que le thème sombre, ainsi que simplifier l'interface de création de QCM en le decoupant en plusieurs étape (encore en cours de développement).
 
 Anthony s'est occupé avec Loïs sur l'amélioration du thème sombre, ainsi que de continuer la documentation utilisateur. 
+
+== Retour d’expérience du Sprint 5
+
+Nathan s'est occupé de faire les interviews avec des professeurs pour recueillir des besoins supplémentaires, et en suite en a implémenté quelques unes des fonctionnalités souhaitées comme l'import de questions, la duplication de questions et de renommer des champs de modèle qui n'était pas explicite.
 
 == Retour d’expérience du Projet
 
