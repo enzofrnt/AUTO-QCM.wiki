@@ -79,6 +79,8 @@ Anthony s'est occupé de terminer la documentation utilisateur et commencer à c
 
 Alexi a ajouté un filtre pour les années pour les qcm dans le dashboard enseignant. Dans ce meme dashboard, il a mis en place les filtres par promo et par groupe pour filtrer les qcm à venir sur le calendrier. Il a également mis en place l'ajout d'images dans les questions. Il a aussi corriger le problème du login qui n'était pas centrée. Ainsi que l'ajout d'une croix pour supprimer les tags et aussi unajout de tag automatique pour l'année de création de la question.
 
+Kilian s'est occupé de peaufiner le dashboard pour le rendu final.
+
 Enzo a géré le git.
 
 Lois a séparé en plusieurs étapes le fomulaire de creation de qcm ainsi que le formulaire de création de question, et a corrigé quelques probleme de CSS globale
