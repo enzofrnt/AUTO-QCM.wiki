@@ -81,6 +81,8 @@ Alexi a ajouté un filtre pour les années pour les qcm dans le dashboard enseig
 
 Enzo a géré le git.
 
+Lois a séparé en plusieurs étapes le fomulaire de creation de qcm ainsi que le formulaire de création de question, et a corrigé quelques probleme de CSS globale
+
 == Retour d’expérience du Projet
 
 __Sera rempli à la fin du projet.__
