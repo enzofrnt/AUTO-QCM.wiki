@@ -87,4 +87,5 @@ Lois a séparé en plusieurs étapes le fomulaire de creation de qcm ainsi que l
 
 == Retour d’expérience du Projet
 
-__Sera rempli à la fin du projet.__
+Enzo :
+Ce projet ma permis d'approfondir mes connaissance dans les technologies utilisée (Django, Docker, Gihtub CI/CD…) et de me confronter à des situation de communication inédite qui me serviront plus tard. je tiens à remercier nos encadrant et nos clients pour leur soutien et leur retour.
