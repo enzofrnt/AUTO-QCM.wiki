@@ -81,9 +81,9 @@ Alexi a ajouté un filtre pour les années pour les qcm dans le dashboard enseig
 
 Kilian s'est occupé de peaufiner le dashboard pour le rendu final.
 
-Enzo a géré le git.
+Enzo a géré le git et corrigé les derniers soucis avec la génération par IA.
 
-Lois a séparé en plusieurs étapes le fomulaire de creation de qcm ainsi que le formulaire de création de question, et a corrigé quelques probleme de CSS global.
+Lois a séparé en plusieurs étapes le formulaire de création de qcm ainsi que le formulaire de création de question, et a corrigé quelques problème de CSS global.
 
 == Retour d’expérience du Projet
 
